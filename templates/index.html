@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GeoStrategy Dashboard</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0d59f2",
+                        "background-light": "#f5f6f8",
+                        "background-dark": "#101622",
+                        "surface-dark": "#1a1f2e",
+                        "danger": "#ef4444",
+                        "success": "#10b981",
+                        "warning": "#f59e0b",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "mono": ["JetBrains Mono", "monospace"],
+                    },
+                    backgroundImage: {
+                        "grid-pattern": "linear-gradient(to right, #ffffff05 1px, transparent 1px), linear-gradient(to bottom, #ffffff05 1px, transparent 1px)",
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for the cyberpunk feel */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #111318;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2d3748;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #4a5568;
+        }
+
+        .glass-panel {
+            background: rgba(26, 31, 46, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .neon-text-green {
+            text-shadow: 0 0 10px rgba(16, 185, 129, 0.5);
+        }
+        .neon-text-red {
+            text-shadow: 0 0 10px rgba(239, 68, 68, 0.5);
+        }
+        .neon-border-primary {
+            box-shadow: 0 0 15px rgba(13, 89, 242, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-background-dark text-white font-display overflow-hidden h-screen w-screen selection:bg-primary/30">
+<div class="flex h-full w-full relative">
+<!-- Background Grid Pattern -->
+<div class="absolute inset-0 bg-grid-pattern bg-[length:40px_40px] pointer-events-none z-0"></div>
+<!-- Sidebar Navigation -->
+<nav class="relative z-10 w-20 lg:w-64 h-full border-r border-white/10 bg-[#111318] flex flex-col justify-between shrink-0">
+<div class="flex flex-col">
+<!-- App Logo Area -->
+<div class="h-20 flex items-center px-6 border-b border-white/5 bg-[#161920]">
+<div class="flex items-center gap-3">
+<div class="bg-primary/20 p-2 rounded text-primary">
+<span class="material-symbols-outlined">public</span>
+</div>
+<span class="text-lg font-bold tracking-tight hidden lg:block text-white/90">TERRA INC.</span>
+</div>
+</div>
+<!-- Nav Links -->
+<div class="flex flex-col gap-1 p-3 mt-2" id="sidebar-nav">
+<!-- Active Link -->
+<a class="flex items-center gap-3 px-3 py-3 rounded bg-primary/10 border-l-2 border-primary text-white group transition-all hover:bg-primary/20 cursor-pointer" data-target="dashboard">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">dashboard</span>
+<span class="text-sm font-medium hidden lg:block">Visão Geral</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-3 rounded text-slate-400 hover:text-white hover:bg-white/5 transition-colors border-l-2 border-transparent cursor-pointer" data-target="economy">
+<span class="material-symbols-outlined">attach_money</span>
+<span class="text-sm font-medium hidden lg:block">Economia</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-3 rounded text-slate-400 hover:text-white hover:bg-white/5 transition-colors border-l-2 border-transparent cursor-pointer" data-target="diplomacy">
+<span class="material-symbols-outlined">handshake</span>
+<span class="text-sm font-medium hidden lg:block">Diplomacia</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-3 rounded text-slate-400 hover:text-white hover:bg-white/5 transition-colors border-l-2 border-transparent cursor-pointer" data-target="military">
+<span class="material-symbols-outlined">military_tech</span>
+<span class="text-sm font-medium hidden lg:block">Militar</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-3 rounded text-slate-400 hover:text-white hover:bg-white/5 transition-colors border-l-2 border-transparent cursor-pointer" data-target="technology">
+<span class="material-symbols-outlined">science</span>
+<span class="text-sm font-medium hidden lg:block">Tecnologia</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-3 rounded text-slate-400 hover:text-white hover:bg-white/5 transition-colors border-l-2 border-transparent cursor-pointer" data-target="politics">
+<span class="material-symbols-outlined">gavel</span>
+<span class="text-sm font-medium hidden lg:block">Política</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-3 rounded text-slate-400 hover:text-white hover:bg-white/5 transition-colors border-l-2 border-transparent cursor-pointer" data-target="espionage">
+<span class="material-symbols-outlined">visibility</span>
+<span class="text-sm font-medium hidden lg:block">Espionagem</span>
+</a>
+</div>
+</div>
+<!-- Bottom Settings -->
+<div class="p-4 border-t border-white/5">
+<button class="flex items-center gap-3 text-slate-400 hover:text-white transition-colors w-full">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-sm font-medium hidden lg:block">Configurações</span>
+</button>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-1 flex flex-col min-w-0 relative z-10">
+<!-- Top Status Bar -->
+<header class="h-20 bg-[#111318]/90 backdrop-blur-md border-b border-white/10 flex items-center justify-between px-6 shrink-0 z-20">
+<!-- Left: Country Info & Stats -->
+<div class="flex items-center gap-8 overflow-x-auto no-scrollbar">
+<!-- Country Flag -->
+<div class="flex items-center gap-3 min-w-max pr-6 border-r border-white/10">
+<div class="h-10 w-10 rounded-full bg-cover bg-center shadow-lg border border-white/20" data-alt="Flag of Republic of Terra, simple geometric emblem" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDh7S8Li07OBcilq_pTwJy8VVLdoD_ciemH9ZP2spPG735xpwA4-MWQ06jGJ0O7StLw9s2mHvjnWWKulpoKtsItYmYBVbQS_3kTEwGX88D-ABPKqfTLW--Vh_CcyYWKDU5WBghKF7_pEnERYl2FF33DcyZzLe2YHcTz5KRlQ5xJ9L7EBx_XF3SRZ6EBOiCc0jsDYSqbhZk5qu52oeh-n1tvuM8mnRwOEyHIXjutB8owXRJBJlCr6K5XSI3zQgdUKZwKoy-qENjavB0');"></div>
+<div class="flex flex-col">
+<span class="text-xs text-slate-400 uppercase tracking-wider font-bold">Jogador</span>
+<span class="font-bold text-white leading-tight">Republic of Terra</span>
+</div>
+</div>
+<!-- Resources -->
+<div class="flex gap-6">
+<!-- Money -->
+<div class="flex flex-col">
+<span class="text-[10px] text-slate-400 uppercase tracking-wider font-semibold">Tesouro</span>
+<div class="flex items-center gap-2">
+<span class="text-success material-symbols-outlined text-[16px]">payments</span>
+<span class="font-mono text-lg font-medium tracking-tight">$4.2T</span>
+<span class="text-xs text-success bg-success/10 px-1 rounded font-mono">+2%</span>
+</div>
+</div>
+<!-- Population -->
+<div class="flex flex-col">
+<span class="text-[10px] text-slate-400 uppercase tracking-wider font-semibold">População</span>
+<div class="flex items-center gap-2">
+<span class="text-blue-400 material-symbols-outlined text-[16px]">groups</span>
+<span class="font-mono text-lg font-medium tracking-tight">120M</span>
+<span class="text-xs text-success bg-success/10 px-1 rounded font-mono">+0.5%</span>
+</div>
+</div>
+<!-- Stability -->
+<div class="flex flex-col">
+<span class="text-[10px] text-slate-400 uppercase tracking-wider font-semibold">Estabilidade</span>
+<div class="flex items-center gap-2">
+<span class="text-warning material-symbols-outlined text-[16px]">balance</span>
+<span class="font-mono text-lg font-medium tracking-tight">85%</span>
+<span class="text-xs text-slate-500 bg-slate-800 px-1 rounded font-mono">-</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right: Date & Action -->
+<div class="flex items-center gap-6 pl-4">
+<div class="flex flex-col items-end">
+<span class="text-[10px] text-slate-400 uppercase tracking-wider font-semibold">Data Atual</span>
+<span class="font-mono text-xl font-bold text-white">JAN 14, 2045</span>
+</div>
+<button class="flex items-center gap-2 bg-primary hover:bg-blue-600 active:bg-blue-700 text-white px-6 py-3 rounded shadow-[0_0_20px_rgba(13,89,242,0.4)] transition-all transform active:scale-95 group">
+<span class="font-bold tracking-wider">PRÓXIMO TURNO</span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">chevron_right</span>
+</button>
+</div>
+</header>
+<!-- Dashboard Content Scrollable Area -->
+<div class="flex-1 overflow-y-auto p-6 space-y-6 relative">
+
+    <!-- VIEW: DASHBOARD (Default) -->
+    <div id="view-dashboard" class="space-y-6 view-section transition-opacity duration-300">
+        <!-- Top Row: Sparkline Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+<!-- GDP Card -->
+<div class="glass-panel p-4 rounded-lg relative overflow-hidden group">
+<div class="flex justify-between items-start mb-2">
+<div class="flex flex-col">
+<span class="text-slate-400 text-xs uppercase tracking-wider font-bold">PIB (Trilhões)</span>
+<span class="text-2xl font-mono font-bold text-white">$12.5T</span>
+</div>
+<span class="text-success text-xs bg-success/10 px-1.5 py-0.5 rounded font-mono">+2.1%</span>
+</div>
+<div class="h-12 w-full mt-2 opacity-60 group-hover:opacity-100 transition-opacity">
+<svg class="w-full h-full stroke-primary fill-primary/10" preserveaspectratio="none" viewbox="0 0 100 25">
+<path d="M0 25 L0 15 L10 18 L20 12 L30 14 L40 8 L50 10 L60 5 L70 8 L80 2 L90 5 L100 0 V25 H0 Z" stroke-width="0"></path>
+<path d="M0 15 L10 18 L20 12 L30 14 L40 8 L50 10 L60 5 L70 8 L80 2 L90 5 L100 0" fill="none" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+<!-- Energy Card -->
+<div class="glass-panel p-4 rounded-lg relative overflow-hidden group">
+<div class="flex justify-between items-start mb-2">
+<div class="flex flex-col">
+<span class="text-slate-400 text-xs uppercase tracking-wider font-bold">Produção Energética</span>
+<span class="text-2xl font-mono font-bold text-white">450GW</span>
+</div>
+<span class="text-success text-xs bg-success/10 px-1.5 py-0.5 rounded font-mono">+0.5%</span>
+</div>
+<div class="h-12 w-full mt-2 opacity-60 group-hover:opacity-100 transition-opacity">
+<svg class="w-full h-full stroke-warning fill-warning/10" preserveaspectratio="none" viewbox="0 0 100 25">
+<path d="M0 25 L0 20 L15 20 L30 18 L45 15 L60 15 L75 10 L90 12 L100 8 V25 H0 Z" stroke-width="0"></path>
+<path d="M0 20 L15 20 L30 18 L45 15 L60 15 L75 10 L90 12 L100 8" fill="none" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+<!-- Military Card -->
+<div class="glass-panel p-4 rounded-lg relative overflow-hidden group border-danger/30">
+<div class="flex justify-between items-start mb-2">
+<div class="flex flex-col">
+<span class="text-slate-400 text-xs uppercase tracking-wider font-bold">DEFCON</span>
+<span class="text-2xl font-mono font-bold text-danger neon-text-red">NÍVEL 4</span>
+</div>
+<span class="text-slate-500 text-xs bg-white/5 px-1.5 py-0.5 rounded font-mono">--</span>
+</div>
+<div class="h-12 w-full mt-2 opacity-60 group-hover:opacity-100 transition-opacity">
+<svg class="w-full h-full stroke-danger fill-danger/10" preserveaspectratio="none" viewbox="0 0 100 25">
+<path d="M0 25 L0 15 H100 V25 H0 Z" stroke-width="0"></path>
+<path d="M0 15 H100" fill="none" stroke-dasharray="4 2" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+<!-- Science Card -->
+<div class="glass-panel p-4 rounded-lg relative overflow-hidden group">
+<div class="flex justify-between items-start mb-2">
+<div class="flex flex-col">
+<span class="text-slate-400 text-xs uppercase tracking-wider font-bold">Pesquisa</span>
+<span class="text-2xl font-mono font-bold text-blue-400">IA Quântica</span>
+</div>
+<span class="text-blue-400 text-xs bg-blue-500/10 px-1.5 py-0.5 rounded font-mono">85%</span>
+</div>
+<div class="w-full bg-white/10 rounded-full h-1.5 mt-6">
+<div class="bg-blue-500 h-1.5 rounded-full" style="width: 85%"></div>
+</div>
+</div>
+</div>
+<!-- Middle Section Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6 h-full">
+<!-- Left Column (Threats & Map) -->
+<div class="lg:col-span-2 flex flex-col gap-6">
+<!-- Threats Section -->
+<div class="glass-panel rounded-lg p-5 border-l-4 border-l-danger">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-white font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-danger animate-pulse">warning</span>
+                                    AMEAÇAS ATUAIS
+                                </h3>
+<span class="text-xs font-mono text-danger border border-danger/30 px-2 py-1 rounded bg-danger/5">ALERTA VERMELHO</span>
+</div>
+<div class="space-y-3">
+<!-- Threat Item 1 -->
+<div class="flex items-center justify-between bg-black/20 p-3 rounded border border-white/5 hover:border-danger/40 transition-colors cursor-pointer group">
+<div class="flex items-center gap-3">
+<div class="p-2 bg-danger/10 rounded text-danger group-hover:bg-danger group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-lg">swords</span>
+</div>
+<div>
+<p class="text-sm font-bold text-white">Tensão Fronteiriça: Setor Norte</p>
+<p class="text-xs text-slate-400">Movimentação de tropas inimigas detectada</p>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="text-xs text-danger font-mono font-bold">CRÍTICO</span>
+<span class="text-[10px] text-slate-500 font-mono">HÁ 2H</span>
+</div>
+</div>
+<!-- Threat Item 2 -->
+<div class="flex items-center justify-between bg-black/20 p-3 rounded border border-white/5 hover:border-warning/40 transition-colors cursor-pointer group">
+<div class="flex items-center gap-3">
+<div class="p-2 bg-warning/10 rounded text-warning group-hover:bg-warning group-hover:text-black transition-colors">
+<span class="material-symbols-outlined text-lg">wifi_tethering_off</span>
+</div>
+<div>
+<p class="text-sm font-bold text-white">Ciberataque: Sistema Bancário</p>
+<p class="text-xs text-slate-400">Tentativa de intrusão neutralizada</p>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="text-xs text-warning font-mono font-bold">MÉDIO</span>
+<span class="text-[10px] text-slate-500 font-mono">HÁ 5H</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Global Ranking Table -->
+<div class="glass-panel rounded-lg p-5 flex-1">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-white font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">trophy</span>
+                                    RANKING GLOBAL
+                                </h3>
+<button class="text-xs text-primary hover:text-white transition-colors">VER TODOS</button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="text-xs text-slate-500 uppercase border-b border-white/10">
+<th class="pb-3 pl-2 font-medium">Rank</th>
+<th class="pb-3 font-medium">Nação</th>
+<th class="pb-3 text-right font-medium">Poderio</th>
+<th class="pb-3 text-right pr-2 font-medium">Tendência</th>
+</tr>
+</thead>
+<tbody class="text-sm">
+<!-- Rank 1 -->
+<tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+<td class="py-3 pl-2 font-mono font-bold text-slate-300">01</td>
+<td class="py-3">
+<div class="flex items-center gap-3">
+<div class="w-6 h-6 rounded-full bg-slate-700 bg-cover" data-alt="Flag of United Federation" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBYygJFSLbbhLv0GzJRl-tojeygh1kBOpaWThOowdisUrccfttPozFv3-nd2uQXAUQjbcxEo6do_VqKVSFz0M0gg8D5q_ALOTshtNHLuQ_KkYMVis-QunjRZd8r4-3cluMskkYaYWt6LMjMKDF-H5u9bXpQ6CTxsj29wP-FxGqXiuA0ffSg-EfAD32VLNgr6MMKikDQ_hTAo_3DbjNeD86OASxBOjS8wFjX2zYizE_lseQTNCeSXHQKXlJFkkenfA5tzGjcBGBfLUI');"></div>
+<span class="font-medium text-white">United Federation</span>
+</div>
+</td>
+<td class="py-3 text-right font-mono text-primary font-bold">9,842</td>
+<td class="py-3 pr-2 text-right text-success text-xs font-mono">▲</td>
+</tr>
+<!-- Rank 2 -->
+<tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+<td class="py-3 pl-2 font-mono font-bold text-slate-300">02</td>
+<td class="py-3">
+<div class="flex items-center gap-3">
+<div class="w-6 h-6 rounded-full bg-slate-700 bg-cover" data-alt="Flag of Euro Alliance" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBc2alPO-t9m_Af0zKgitT2xZz3MRCne_r_T6fvH_b_C2tsU79iIP0eP7ay9DL83B-VImzP70OQWPH-EsPjRDMThWvKLwttPTQsf4yOmYT4gsKYOz1ijPRnQ6u3vRNHGGTOiC3QVnp3G0nx684zxjn2CqpZ76BNG_iXwblCx7W9uWDpfjtlDXKggwO1MAmJoTzVBseo1_6Z5ySHtnAQrO9yhbth6nAj24bOcytKs-lkebndwHM8hKwef-1690luR61RafPZCgJrtcA');"></div>
+<span class="font-medium text-white">Euro Alliance</span>
+</div>
+</td>
+<td class="py-3 text-right font-mono text-primary font-bold">9,215</td>
+<td class="py-3 pr-2 text-right text-slate-500 text-xs font-mono">-</td>
+</tr>
+<!-- Rank 3 (Player) -->
+<tr class="border-b border-white/5 bg-primary/5 hover:bg-primary/10 transition-colors border-l-2 border-l-primary">
+<td class="py-3 pl-2 font-mono font-bold text-white">03</td>
+<td class="py-3">
+<div class="flex items-center gap-3">
+<div class="w-6 h-6 rounded-full bg-slate-700 bg-cover" data-alt="Flag of Republic of Terra" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD07lkQ-EDQOSFdOtF4u4UR1KdIJvnXBV7T5atE9nSwXnUVtwpQdWsJC3iQHsMMcsB4S2nL_rTE1a0F-pn5x905n1D6Fo6YxkkE6XZTVzpIkxpu69DKPRZM5C1rQRTQyLNR6J97nHG2uw6fh9ntoJ7fThWv6wf2DbuHkqT-mUO95W4XCX-funfTo1xZDBKkXOi9a6blJRpSX4BsytPlBKwYx1wGCBc0O0dm_DHKatndQLunLkxCPIEy8aPHKLwG0HV0SxhXYxDa7HQ');"></div>
+<span class="font-bold text-white">Republic of Terra</span>
+<span class="text-[10px] bg-primary/20 text-primary px-1 rounded">VOCÊ</span>
+</div>
+</td>
+<td class="py-3 text-right font-mono text-white font-bold text-lg">8,500</td>
+<td class="py-3 pr-2 text-right text-success text-xs font-mono">▲</td>
+</tr>
+<!-- Rank 4 -->
+<tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+<td class="py-3 pl-2 font-mono font-bold text-slate-300">04</td>
+<td class="py-3">
+<div class="flex items-center gap-3">
+<div class="w-6 h-6 rounded-full bg-slate-700 bg-cover" data-alt="Flag of Pacific Pact" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB-303Kw0Oiq_91M9yfx5kSUXZztElf940zxxRxuPDZ2upwymPFk4fB51-InIfNTLX_goDon8I7u0N4NZRMFum8PSoE0-V3cvhgaq5xI43F-aamhAheOdBx3VTLbFHKhj41KE99AiL_ZTumJV0Z8NPb5rHp0hHbzYFm1faQZpaCEj_F6lK41pgZYyjCUQpaurEQeklHxZpAdQVkzFc_IJr_CCyS21qASflJYpjiwONuAJxxEX71vcTn2ectXJU7CefjH9KTHR2zyFQ');"></div>
+<span class="font-medium text-white text-slate-300">Pacific Pact</span>
+</div>
+</td>
+<td class="py-3 text-right font-mono text-primary font-bold">7,820</td>
+<td class="py-3 pr-2 text-right text-danger text-xs font-mono">▼</td>
+</tr>
+<!-- Rank 5 -->
+<tr class="hover:bg-white/5 transition-colors">
+<td class="py-3 pl-2 font-mono font-bold text-slate-300">05</td>
+<td class="py-3">
+<div class="flex items-center gap-3">
+<div class="w-6 h-6 rounded-full bg-slate-700 bg-cover" data-alt="Flag of African Union" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAMMsc8NvLl9wrLvMdDfzhRy6I2SH5Y86grE1eO653Y1jPaKKsPkXxKXEDd63yXZfH5ViSAr9oRS0OUWf8Hr_7J2lqFPjpylwHTrzv87yYKuu4auqLjvjS8tF0ZCSjbN8UmD-8cURJKfsmAznXrxv5XnweqjsmvLPYQtiSzF_b3RucHsFJImMYrp_xap-kYl1bUUF9DfQW790K_dMlI5UHzL4BDBM0n8JHgF9xufs_2NscgnPvxgQotKzzEiOlHOqFHD9EezJE4a0A');"></div>
+<span class="font-medium text-white text-slate-300">African Union</span>
+</div>
+</td>
+<td class="py-3 text-right font-mono text-primary font-bold">6,450</td>
+<td class="py-3 pr-2 text-right text-success text-xs font-mono">▲</td>
+</tr>
+</tbody>
+</table>
+        </div>
+        </div>
+        </div>
+        <!-- Right Column (Event Log) -->
+        <div class="lg:col-span-1 h-full min-h-[400px]">
+<div class="glass-panel rounded-lg p-0 flex flex-col h-full border border-white/10 overflow-hidden">
+<div class="p-4 border-b border-white/10 bg-[#161920]">
+<h3 class="text-white font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-blue-400">rss_feed</span>
+                                    LOG DE EVENTOS
+                                </h3>
+</div>
+<!-- Scrollable Feed -->
+<div class="flex-1 overflow-y-auto p-4 space-y-4 font-mono text-sm bg-black/20 inner-shadow">
+<!-- Event Item -->
+<div class="flex gap-3 items-start opacity-100">
+<span class="text-slate-500 text-[10px] pt-1">[14:05]</span>
+<div class="flex flex-col">
+<span class="text-blue-400 font-bold text-xs">P&amp;D CONCLUÍDO</span>
+<span class="text-slate-300 text-xs">Avanço em Computação Quântica finalizado.</span>
+</div>
+</div>
+<!-- Event Item -->
+<div class="flex gap-3 items-start opacity-90">
+<span class="text-slate-500 text-[10px] pt-1">[14:02]</span>
+<div class="flex flex-col">
+<span class="text-white font-bold text-xs">TRATADO ASSINADO</span>
+<span class="text-slate-400 text-xs">Euro Alliance e Pacific Pact firmaram acordo comercial.</span>
+</div>
+</div>
+<!-- Event Item -->
+<div class="flex gap-3 items-start opacity-80">
+<span class="text-slate-500 text-[10px] pt-1">[13:45]</span>
+<div class="flex flex-col">
+<span class="text-danger font-bold text-xs">ESPIÃO DETECTADO</span>
+<span class="text-slate-400 text-xs">Agente estrangeiro capturado no Setor 7.</span>
+</div>
+</div>
+<!-- Event Item -->
+<div class="flex gap-3 items-start opacity-70">
+<span class="text-slate-500 text-[10px] pt-1">[12:30]</span>
+<div class="flex flex-col">
+<span class="text-success font-bold text-xs">MERCADO EM ALTA</span>
+<span class="text-slate-400 text-xs">Índice global subiu 2.4% após anúncio de paz.</span>
+</div>
+</div>
+<!-- Event Item -->
+<div class="flex gap-3 items-start opacity-60">
+<span class="text-slate-500 text-[10px] pt-1">[10:15]</span>
+<div class="flex flex-col">
+<span class="text-white font-bold text-xs">ELEIÇÕES INICIADAS</span>
+<span class="text-slate-400 text-xs">Período eleitoral começou na região sul.</span>
+</div>
+</div>
+<!-- Event Item -->
+<div class="flex gap-3 items-start opacity-50">
+<span class="text-slate-500 text-[10px] pt-1">[09:00]</span>
+<div class="flex flex-col">
+<span class="text-slate-400 font-bold text-xs">TURNO INICIADO</span>
+<span class="text-slate-500 text-xs">Relatório diário gerado.</span>
+</div>
+</div>
+</div>
+<!-- Feed Footer -->
+<div class="p-2 bg-[#161920] border-t border-white/10">
+<div class="relative">
+<input class="w-full bg-black/40 border border-white/10 rounded px-3 py-1.5 text-xs text-white focus:outline-none focus:border-primary/50" placeholder="Filtrar eventos..." type="text"/>
+<span class="material-symbols-outlined absolute right-2 top-1.5 text-slate-600 text-[16px]">filter_list</span>
+</div>
+        </div>
+        </div>
+        </div>
+        </div>
+    </div> <!-- End Dashboard View -->
+
+    <!-- VIEW: ECONOMY -->
+    <div id="view-economy" class="hidden view-section space-y-6">
+        <div class="glass-panel p-6 rounded-lg">
+            <h2 class="text-2xl font-bold text-white mb-4 flex items-center gap-3">
+                <span class="material-symbols-outlined text-success">attach_money</span> Mercado Global & Recursos
+            </h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Market Prices -->
+                <div class="bg-black/20 rounded p-4">
+                    <h3 class="text-slate-400 text-sm font-bold uppercase mb-4">Commodities (Preço Spot)</h3>
+                    <div id="market-table" class="space-y-2">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+                <!-- Trade Actions -->
+                <div class="bg-black/20 rounded p-4">
+                    <h3 class="text-slate-400 text-sm font-bold uppercase mb-4">Balança Comercial</h3>
+                    <div id="resources-balance-list" class="space-y-2">
+                         <!-- Filled by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- VIEW: DIPLOMACY -->
+    <div id="view-diplomacy" class="hidden view-section space-y-6">
+        <div class="glass-panel p-6 rounded-lg">
+             <h2 class="text-2xl font-bold text-white mb-4 flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary">public</span> Relações Internacionais
+            </h2>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left">
+                    <thead>
+                        <tr class="text-xs text-slate-500 uppercase border-b border-white/10">
+                            <th class="p-3">Nação</th>
+                            <th class="p-3">Alinhamento</th>
+                            <th class="p-3">Relação</th>
+                            <th class="p-3">Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody id="diplomacy-table-body">
+                        <!-- Filled by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- VIEW: MILITARY -->
+    <div id="view-military" class="hidden view-section space-y-6">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div class="glass-panel p-6 rounded-lg lg:col-span-2">
+                <h2 class="text-2xl font-bold text-white mb-4 flex items-center gap-3">
+                    <span class="material-symbols-outlined text-danger">military_tech</span> Estado Maior
+                </h2>
+                <div class="grid grid-cols-3 gap-4 mb-6">
+                    <div class="bg-white/5 p-4 rounded text-center">
+                        <span class="text-slate-400 text-xs block">Ativos</span>
+                        <span class="text-2xl font-mono font-bold text-white" id="mil-active">0</span>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded text-center">
+                        <span class="text-slate-400 text-xs block">Reserva</span>
+                        <span class="text-2xl font-mono font-bold text-white" id="mil-reserve">0</span>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded text-center">
+                        <span class="text-slate-400 text-xs block">Qualidade</span>
+                        <span class="text-2xl font-mono font-bold text-warning" id="mil-quality">0%</span>
+                    </div>
+                </div>
+                <h3 class="text-lg font-bold text-white mb-2">Recrutamento</h3>
+                <div class="flex gap-4">
+                    <button class="bg-white/10 hover:bg-white/20 text-white px-4 py-2 rounded flex items-center gap-2 transition-colors" data-action="recruit_unit" data-payload='{"unit_type": "infantry"}'>
+                        <span class="material-symbols-outlined">person_add</span> Recrutar Infantaria ($0.1T)
+                    </button>
+                    <button class="bg-white/10 hover:bg-white/20 text-white px-4 py-2 rounded flex items-center gap-2 transition-colors" data-action="recruit_unit" data-payload='{"unit_type": "logistics"}'>
+                        <span class="material-symbols-outlined">local_shipping</span> Produzir Logística ($0.05T)
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- VIEW: TECHNOLOGY -->
+    <div id="view-technology" class="hidden view-section space-y-6">
+         <div class="glass-panel p-6 rounded-lg">
+            <h2 class="text-2xl font-bold text-white mb-4 flex items-center gap-3">
+                <span class="material-symbols-outlined text-blue-400">science</span> Árvore Tecnológica
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="bg-black/40 border border-white/10 rounded p-4 hover:border-blue-500/50 transition-colors">
+                    <h3 class="text-white font-bold">IA Quântica</h3>
+                    <p class="text-slate-400 text-xs mb-3">Aumenta eficiência de pesquisa em 20%.</p>
+                    <button class="w-full bg-blue-600/20 hover:bg-blue-600/40 text-blue-400 text-sm py-2 rounded border border-blue-600/30"
+                        data-action="research" data-payload='{"tech_name": "IA Quântica", "cost": 0.5}'>Pesquisar ($0.5T)</button>
+                </div>
+                <div class="bg-black/40 border border-white/10 rounded p-4 hover:border-blue-500/50 transition-colors">
+                    <h3 class="text-white font-bold">Fusão Nuclear</h3>
+                    <p class="text-slate-400 text-xs mb-3">Energia infinita e limpa.</p>
+                    <button class="w-full bg-blue-600/20 hover:bg-blue-600/40 text-blue-400 text-sm py-2 rounded border border-blue-600/30"
+                        data-action="research" data-payload='{"tech_name": "Fusão Nuclear", "cost": 1.0}'>Pesquisar ($1.0T)</button>
+                </div>
+                 <div class="bg-black/40 border border-white/10 rounded p-4 hover:border-blue-500/50 transition-colors">
+                    <h3 class="text-white font-bold">Exoesqueletos Militares</h3>
+                    <p class="text-slate-400 text-xs mb-3">Aumenta ataque da infantaria em 50%.</p>
+                    <button class="w-full bg-blue-600/20 hover:bg-blue-600/40 text-blue-400 text-sm py-2 rounded border border-blue-600/30"
+                        data-action="research" data-payload='{"tech_name": "Exoesqueletos", "cost": 0.8}'>Pesquisar ($0.8T)</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- VIEW: POLITICS -->
+    <div id="view-politics" class="hidden view-section space-y-6">
+         <div class="glass-panel p-6 rounded-lg">
+            <h2 class="text-2xl font-bold text-white mb-4 flex items-center gap-3">
+                <span class="material-symbols-outlined text-warning">gavel</span> Políticas Internas
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="bg-black/40 p-4 rounded flex items-center justify-between">
+                    <div>
+                        <h4 class="text-white font-bold">Carga Tributária</h4>
+                        <p class="text-slate-400 text-xs">Atual: Média</p>
+                    </div>
+                    <div class="flex gap-2">
+                         <button class="bg-white/10 hover:bg-white/20 text-white px-3 py-1 rounded text-xs" data-action="set_policy" data-payload='{"policy": "low_tax"}'>Baixa</button>
+                         <button class="bg-white/10 hover:bg-white/20 text-white px-3 py-1 rounded text-xs" data-action="set_policy" data-payload='{"policy": "high_tax"}'>Alta</button>
+                    </div>
+                </div>
+                 <div class="bg-black/40 p-4 rounded flex items-center justify-between">
+                    <div>
+                        <h4 class="text-white font-bold">Investimento Social</h4>
+                        <p class="text-slate-400 text-xs">Atual: Médio</p>
+                    </div>
+                    <div class="flex gap-2">
+                         <button class="bg-white/10 hover:bg-white/20 text-white px-3 py-1 rounded text-xs" data-action="set_policy" data-payload='{"policy": "low_welfare"}'>Baixo</button>
+                         <button class="bg-white/10 hover:bg-white/20 text-white px-3 py-1 rounded text-xs" data-action="set_policy" data-payload='{"policy": "high_welfare"}'>Alto</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- VIEW: ESPIONAGE -->
+    <div id="view-espionage" class="hidden view-section space-y-6">
+         <div class="glass-panel p-6 rounded-lg">
+            <h2 class="text-2xl font-bold text-white mb-4 flex items-center gap-3">
+                <span class="material-symbols-outlined text-slate-400">visibility</span> Operações de Inteligência
+            </h2>
+             <div class="bg-black/40 border border-white/10 rounded p-4">
+                <h3 class="text-white font-bold mb-4">Missões Disponíveis</h3>
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center bg-black/20 p-3 rounded">
+                        <div class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-danger">travel_explore</span>
+                            <div>
+                                <p class="text-sm font-bold text-white">Infiltrar Rede Chinesa</p>
+                                <p class="text-xs text-slate-400">Risco: Alto | Custo: $0.2T</p>
+                            </div>
+                        </div>
+                        <button class="bg-white/10 hover:bg-white/20 text-white px-4 py-2 rounded text-xs"
+                            data-action="espionage_mission" data-payload='{"target": "chn", "mission": "infiltrate"}'>Iniciar</button>
+                    </div>
+                     <div class="flex justify-between items-center bg-black/20 p-3 rounded">
+                        <div class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-warning">lock_open</span>
+                            <div>
+                                <p class="text-sm font-bold text-white">Sabotagem Industrial (EUA)</p>
+                                <p class="text-xs text-slate-400">Risco: Extremo | Custo: $0.5T</p>
+                            </div>
+                        </div>
+                        <button class="bg-white/10 hover:bg-white/20 text-white px-4 py-2 rounded text-xs"
+                            data-action="espionage_mission" data-payload='{"target": "usa", "mission": "sabotage"}'>Iniciar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+</main>
+</div>
+<!-- Overlay Gradient for Cinematic Effect -->
+<div class="pointer-events-none fixed inset-0 bg-gradient-to-t from-[#101622] via-transparent to-transparent opacity-40 z-50"></div>
+<div class="pointer-events-none fixed inset-0 bg-gradient-to-r from-[#101622]/30 via-transparent to-[#101622]/30 z-50"></div>
+<script src="/static/js/main.js"></script>
+</body></html>
