@@ -1,0 +1,3908 @@
+{
+    "bra": {
+        "name": "Brasil",
+        "attributes": {
+            "gdp_trillions": 2.1,
+            "population_millions": 216,
+            "stability_index": 0.65,
+            "corruption_index": 0.45
+        },
+        "resources_balance": {
+            "oil": 0.2,
+            "food": 0.8,
+            "tech": -0.6,
+            "fertilizer": -0.7
+        },
+        "military": {
+            "manpower_active": 360000,
+            "manpower_reserve": 1300000,
+            "equipment_quality": 0.6
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [
+                "arg"
+            ],
+            "trade_partners": [
+                "chn",
+                "usa",
+                "arg"
+            ]
+        }
+    },
+    "usa": {
+        "name": "Estados Unidos",
+        "attributes": {
+            "gdp_trillions": 25.0,
+            "population_millions": 331,
+            "stability_index": 0.7,
+            "corruption_index": 0.2
+        },
+        "resources_balance": {
+            "oil": 0.1,
+            "food": 0.5,
+            "tech": 0.9,
+            "fertilizer": 0.2
+        },
+        "military": {
+            "manpower_active": 1300000,
+            "manpower_reserve": 800000,
+            "equipment_quality": 1.0
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [
+                "chn",
+                "rus"
+            ],
+            "trade_partners": [
+                "can",
+                "mex",
+                "chn"
+            ]
+        }
+    },
+    "chn": {
+        "name": "China",
+        "attributes": {
+            "gdp_trillions": 18.0,
+            "population_millions": 1400,
+            "stability_index": 0.8,
+            "corruption_index": 0.5
+        },
+        "resources_balance": {
+            "oil": -0.4,
+            "food": -0.1,
+            "tech": 0.7,
+            "fertilizer": 0.5
+        },
+        "military": {
+            "manpower_active": 2000000,
+            "manpower_reserve": 1000000,
+            "equipment_quality": 0.85
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [
+                "usa",
+                "ind"
+            ],
+            "trade_partners": [
+                "rus",
+                "bra",
+                "usa"
+            ]
+        }
+    },
+    "rus": {
+        "name": "Rússia",
+        "attributes": {
+            "gdp_trillions": 1.7,
+            "population_millions": 144,
+            "stability_index": 0.6,
+            "corruption_index": 0.7
+        },
+        "resources_balance": {
+            "oil": 0.8,
+            "food": 0.4,
+            "tech": -0.5,
+            "fertilizer": 0.9
+        },
+        "military": {
+            "manpower_active": 900000,
+            "manpower_reserve": 2000000,
+            "equipment_quality": 0.7
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [
+                "usa",
+                "eu"
+            ],
+            "trade_partners": [
+                "chn",
+                "ind"
+            ]
+        }
+    },
+    "eu": {
+        "name": "União Europeia",
+        "attributes": {
+            "gdp_trillions": 17.0,
+            "population_millions": 447,
+            "stability_index": 0.85,
+            "corruption_index": 0.15
+        },
+        "resources_balance": {
+            "oil": -0.6,
+            "food": 0.2,
+            "tech": 0.8,
+            "fertilizer": -0.2
+        },
+        "military": {
+            "manpower_active": 1400000,
+            "manpower_reserve": 1500000,
+            "equipment_quality": 0.9
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [
+                "rus"
+            ],
+            "trade_partners": [
+                "usa",
+                "chn"
+            ]
+        }
+    },
+    "npc_0": {
+        "name": "South Sokovia 0",
+        "attributes": {
+            "gdp_trillions": 0.447,
+            "population_millions": 17,
+            "stability_index": 0.34,
+            "corruption_index": 0.11
+        },
+        "resources_balance": {
+            "oil": -0.28,
+            "food": 0.45,
+            "tech": -0.32,
+            "fertilizer": 0.17
+        },
+        "military": {
+            "manpower_active": 21003,
+            "manpower_reserve": 260051,
+            "equipment_quality": 0.5
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_1": {
+        "name": "South Valenwood 1",
+        "attributes": {
+            "gdp_trillions": 0.343,
+            "population_millions": 16,
+            "stability_index": 0.56,
+            "corruption_index": 0.36
+        },
+        "resources_balance": {
+            "oil": 0.16,
+            "food": -0.08,
+            "tech": -0.16,
+            "fertilizer": 0.4
+        },
+        "military": {
+            "manpower_active": 41558,
+            "manpower_reserve": 219005,
+            "equipment_quality": 0.54
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_2": {
+        "name": "Kingdom of Skyrim 2",
+        "attributes": {
+            "gdp_trillions": 0.429,
+            "population_millions": 18,
+            "stability_index": 0.41,
+            "corruption_index": 0.26
+        },
+        "resources_balance": {
+            "oil": 0.32,
+            "food": -0.49,
+            "tech": -0.17,
+            "fertilizer": -0.45
+        },
+        "military": {
+            "manpower_active": 73129,
+            "manpower_reserve": 250469,
+            "equipment_quality": 0.27
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_3": {
+        "name": "Republic of Valenwood 3",
+        "attributes": {
+            "gdp_trillions": 0.065,
+            "population_millions": 41,
+            "stability_index": 0.44,
+            "corruption_index": 0.46
+        },
+        "resources_balance": {
+            "oil": 0.01,
+            "food": 0.03,
+            "tech": -0.24,
+            "fertilizer": 0.39
+        },
+        "military": {
+            "manpower_active": 14816,
+            "manpower_reserve": 27113,
+            "equipment_quality": 0.58
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_4": {
+        "name": "Kingdom of Azeroth 4",
+        "attributes": {
+            "gdp_trillions": 0.42,
+            "population_millions": 48,
+            "stability_index": 0.55,
+            "corruption_index": 0.25
+        },
+        "resources_balance": {
+            "oil": 0.03,
+            "food": 0.26,
+            "tech": -0.66,
+            "fertilizer": -0.19
+        },
+        "military": {
+            "manpower_active": 21875,
+            "manpower_reserve": 103025,
+            "equipment_quality": 0.46
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_5": {
+        "name": "New Latveria 5",
+        "attributes": {
+            "gdp_trillions": 0.113,
+            "population_millions": 5,
+            "stability_index": 0.36,
+            "corruption_index": 0.23
+        },
+        "resources_balance": {
+            "oil": -0.44,
+            "food": -0.49,
+            "tech": -0.42,
+            "fertilizer": -0.13
+        },
+        "military": {
+            "manpower_active": 46340,
+            "manpower_reserve": 238494,
+            "equipment_quality": 0.55
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_6": {
+        "name": "North Hammerfell 6",
+        "attributes": {
+            "gdp_trillions": 0.295,
+            "population_millions": 7,
+            "stability_index": 0.49,
+            "corruption_index": 0.15
+        },
+        "resources_balance": {
+            "oil": 0.18,
+            "food": -0.15,
+            "tech": -0.11,
+            "fertilizer": 0.16
+        },
+        "military": {
+            "manpower_active": 82871,
+            "manpower_reserve": 71396,
+            "equipment_quality": 0.6
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_7": {
+        "name": "Kingdom of Genosha 7",
+        "attributes": {
+            "gdp_trillions": 0.281,
+            "population_millions": 6,
+            "stability_index": 0.81,
+            "corruption_index": 0.11
+        },
+        "resources_balance": {
+            "oil": -0.38,
+            "food": -0.41,
+            "tech": -0.11,
+            "fertilizer": -0.22
+        },
+        "military": {
+            "manpower_active": 43869,
+            "manpower_reserve": 397499,
+            "equipment_quality": 0.56
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_8": {
+        "name": "South Genosha 8",
+        "attributes": {
+            "gdp_trillions": 0.263,
+            "population_millions": 22,
+            "stability_index": 0.32,
+            "corruption_index": 0.24
+        },
+        "resources_balance": {
+            "oil": -0.08,
+            "food": -0.39,
+            "tech": -0.74,
+            "fertilizer": -0.16
+        },
+        "military": {
+            "manpower_active": 82573,
+            "manpower_reserve": 345324,
+            "equipment_quality": 0.35
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_9": {
+        "name": "North Borginia 9",
+        "attributes": {
+            "gdp_trillions": 0.297,
+            "population_millions": 14,
+            "stability_index": 0.37,
+            "corruption_index": 0.73
+        },
+        "resources_balance": {
+            "oil": -0.28,
+            "food": 0.46,
+            "tech": -0.2,
+            "fertilizer": 0.48
+        },
+        "military": {
+            "manpower_active": 96586,
+            "manpower_reserve": 10710,
+            "equipment_quality": 0.27
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_10": {
+        "name": "New Sokovia 10",
+        "attributes": {
+            "gdp_trillions": 0.497,
+            "population_millions": 41,
+            "stability_index": 0.57,
+            "corruption_index": 0.12
+        },
+        "resources_balance": {
+            "oil": -0.43,
+            "food": -0.43,
+            "tech": -0.46,
+            "fertilizer": -0.35
+        },
+        "military": {
+            "manpower_active": 27355,
+            "manpower_reserve": 376729,
+            "equipment_quality": 0.38
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_11": {
+        "name": "Federation of Wakanda 11",
+        "attributes": {
+            "gdp_trillions": 0.176,
+            "population_millions": 17,
+            "stability_index": 0.4,
+            "corruption_index": 0.37
+        },
+        "resources_balance": {
+            "oil": 0.47,
+            "food": -0.2,
+            "tech": -0.16,
+            "fertilizer": -0.13
+        },
+        "military": {
+            "manpower_active": 45564,
+            "manpower_reserve": 129024,
+            "equipment_quality": 0.41
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_12": {
+        "name": "Republic of Tarkov 12",
+        "attributes": {
+            "gdp_trillions": 0.267,
+            "population_millions": 26,
+            "stability_index": 0.4,
+            "corruption_index": 0.57
+        },
+        "resources_balance": {
+            "oil": 0.12,
+            "food": -0.06,
+            "tech": -0.46,
+            "fertilizer": 0.35
+        },
+        "military": {
+            "manpower_active": 45650,
+            "manpower_reserve": 58074,
+            "equipment_quality": 0.36
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_13": {
+        "name": "North Cyrodiil 13",
+        "attributes": {
+            "gdp_trillions": 0.492,
+            "population_millions": 50,
+            "stability_index": 0.8,
+            "corruption_index": 0.42
+        },
+        "resources_balance": {
+            "oil": -0.44,
+            "food": 0.39,
+            "tech": -0.51,
+            "fertilizer": -0.18
+        },
+        "military": {
+            "manpower_active": 38071,
+            "manpower_reserve": 497660,
+            "equipment_quality": 0.57
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_14": {
+        "name": "Republic of Cyrodiil 14",
+        "attributes": {
+            "gdp_trillions": 0.133,
+            "population_millions": 43,
+            "stability_index": 0.47,
+            "corruption_index": 0.25
+        },
+        "resources_balance": {
+            "oil": -0.38,
+            "food": 0.38,
+            "tech": -0.45,
+            "fertilizer": -0.03
+        },
+        "military": {
+            "manpower_active": 76900,
+            "manpower_reserve": 357166,
+            "equipment_quality": 0.28
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_15": {
+        "name": "Republic of Morrowind 15",
+        "attributes": {
+            "gdp_trillions": 0.075,
+            "population_millions": 38,
+            "stability_index": 0.45,
+            "corruption_index": 0.38
+        },
+        "resources_balance": {
+            "oil": 0.03,
+            "food": 0.3,
+            "tech": -0.51,
+            "fertilizer": 0.18
+        },
+        "military": {
+            "manpower_active": 93194,
+            "manpower_reserve": 486129,
+            "equipment_quality": 0.25
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_16": {
+        "name": "Federation of Borginia 16",
+        "attributes": {
+            "gdp_trillions": 0.446,
+            "population_millions": 9,
+            "stability_index": 0.33,
+            "corruption_index": 0.37
+        },
+        "resources_balance": {
+            "oil": -0.38,
+            "food": 0.36,
+            "tech": -0.79,
+            "fertilizer": 0.42
+        },
+        "military": {
+            "manpower_active": 29948,
+            "manpower_reserve": 475465,
+            "equipment_quality": 0.58
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_17": {
+        "name": "Federation of Summerset 17",
+        "attributes": {
+            "gdp_trillions": 0.412,
+            "population_millions": 31,
+            "stability_index": 0.67,
+            "corruption_index": 0.76
+        },
+        "resources_balance": {
+            "oil": 0.14,
+            "food": -0.05,
+            "tech": -0.66,
+            "fertilizer": -0.14
+        },
+        "military": {
+            "manpower_active": 81150,
+            "manpower_reserve": 235416,
+            "equipment_quality": 0.49
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_18": {
+        "name": "New Hammerfell 18",
+        "attributes": {
+            "gdp_trillions": 0.043,
+            "population_millions": 33,
+            "stability_index": 0.62,
+            "corruption_index": 0.52
+        },
+        "resources_balance": {
+            "oil": 0.19,
+            "food": 0.01,
+            "tech": -0.59,
+            "fertilizer": -0.36
+        },
+        "military": {
+            "manpower_active": 50345,
+            "manpower_reserve": 373023,
+            "equipment_quality": 0.22
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_19": {
+        "name": "New Arstotzka 19",
+        "attributes": {
+            "gdp_trillions": 0.478,
+            "population_millions": 39,
+            "stability_index": 0.8,
+            "corruption_index": 0.68
+        },
+        "resources_balance": {
+            "oil": 0.0,
+            "food": -0.48,
+            "tech": -0.52,
+            "fertilizer": -0.45
+        },
+        "military": {
+            "manpower_active": 99213,
+            "manpower_reserve": 113538,
+            "equipment_quality": 0.5
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_20": {
+        "name": "North Borginia 20",
+        "attributes": {
+            "gdp_trillions": 0.132,
+            "population_millions": 37,
+            "stability_index": 0.89,
+            "corruption_index": 0.59
+        },
+        "resources_balance": {
+            "oil": -0.18,
+            "food": -0.15,
+            "tech": -0.76,
+            "fertilizer": 0.23
+        },
+        "military": {
+            "manpower_active": 44661,
+            "manpower_reserve": 244945,
+            "equipment_quality": 0.37
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_21": {
+        "name": "North High Rock 21",
+        "attributes": {
+            "gdp_trillions": 0.434,
+            "population_millions": 40,
+            "stability_index": 0.49,
+            "corruption_index": 0.72
+        },
+        "resources_balance": {
+            "oil": 0.04,
+            "food": -0.07,
+            "tech": -0.75,
+            "fertilizer": -0.16
+        },
+        "military": {
+            "manpower_active": 43481,
+            "manpower_reserve": 476924,
+            "equipment_quality": 0.53
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_22": {
+        "name": "North Wakanda 22",
+        "attributes": {
+            "gdp_trillions": 0.431,
+            "population_millions": 22,
+            "stability_index": 0.69,
+            "corruption_index": 0.33
+        },
+        "resources_balance": {
+            "oil": -0.02,
+            "food": -0.01,
+            "tech": -0.55,
+            "fertilizer": -0.35
+        },
+        "military": {
+            "manpower_active": 48827,
+            "manpower_reserve": 267317,
+            "equipment_quality": 0.29
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_23": {
+        "name": "Republic of High Rock 23",
+        "attributes": {
+            "gdp_trillions": 0.145,
+            "population_millions": 19,
+            "stability_index": 0.53,
+            "corruption_index": 0.26
+        },
+        "resources_balance": {
+            "oil": 0.27,
+            "food": -0.01,
+            "tech": -0.36,
+            "fertilizer": -0.16
+        },
+        "military": {
+            "manpower_active": 8330,
+            "manpower_reserve": 370774,
+            "equipment_quality": 0.41
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_24": {
+        "name": "South Qumar 24",
+        "attributes": {
+            "gdp_trillions": 0.356,
+            "population_millions": 5,
+            "stability_index": 0.81,
+            "corruption_index": 0.33
+        },
+        "resources_balance": {
+            "oil": -0.09,
+            "food": 0.37,
+            "tech": -0.43,
+            "fertilizer": -0.39
+        },
+        "military": {
+            "manpower_active": 57729,
+            "manpower_reserve": 462789,
+            "equipment_quality": 0.43
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_25": {
+        "name": "Federation of Borginia 25",
+        "attributes": {
+            "gdp_trillions": 0.085,
+            "population_millions": 15,
+            "stability_index": 0.8,
+            "corruption_index": 0.21
+        },
+        "resources_balance": {
+            "oil": -0.33,
+            "food": 0.26,
+            "tech": -0.58,
+            "fertilizer": -0.47
+        },
+        "military": {
+            "manpower_active": 67576,
+            "manpower_reserve": 490465,
+            "equipment_quality": 0.49
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_26": {
+        "name": "New Gondor 26",
+        "attributes": {
+            "gdp_trillions": 0.307,
+            "population_millions": 46,
+            "stability_index": 0.72,
+            "corruption_index": 0.16
+        },
+        "resources_balance": {
+            "oil": 0.34,
+            "food": 0.05,
+            "tech": -0.58,
+            "fertilizer": 0.35
+        },
+        "military": {
+            "manpower_active": 86758,
+            "manpower_reserve": 331522,
+            "equipment_quality": 0.55
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_27": {
+        "name": "South Oblivion 27",
+        "attributes": {
+            "gdp_trillions": 0.339,
+            "population_millions": 20,
+            "stability_index": 0.42,
+            "corruption_index": 0.64
+        },
+        "resources_balance": {
+            "oil": 0.25,
+            "food": 0.5,
+            "tech": -0.35,
+            "fertilizer": 0.18
+        },
+        "military": {
+            "manpower_active": 44479,
+            "manpower_reserve": 44107,
+            "equipment_quality": 0.26
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_28": {
+        "name": "Kingdom of Skyrim 28",
+        "attributes": {
+            "gdp_trillions": 0.261,
+            "population_millions": 28,
+            "stability_index": 0.87,
+            "corruption_index": 0.46
+        },
+        "resources_balance": {
+            "oil": 0.33,
+            "food": 0.1,
+            "tech": -0.37,
+            "fertilizer": 0.18
+        },
+        "military": {
+            "manpower_active": 38646,
+            "manpower_reserve": 491261,
+            "equipment_quality": 0.23
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_29": {
+        "name": "Federation of Skyrim 29",
+        "attributes": {
+            "gdp_trillions": 0.067,
+            "population_millions": 21,
+            "stability_index": 0.67,
+            "corruption_index": 0.55
+        },
+        "resources_balance": {
+            "oil": -0.12,
+            "food": -0.05,
+            "tech": -0.13,
+            "fertilizer": -0.11
+        },
+        "military": {
+            "manpower_active": 27496,
+            "manpower_reserve": 440398,
+            "equipment_quality": 0.42
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_30": {
+        "name": "Kingdom of High Rock 30",
+        "attributes": {
+            "gdp_trillions": 0.05,
+            "population_millions": 17,
+            "stability_index": 0.83,
+            "corruption_index": 0.76
+        },
+        "resources_balance": {
+            "oil": 0.23,
+            "food": 0.3,
+            "tech": -0.28,
+            "fertilizer": -0.05
+        },
+        "military": {
+            "manpower_active": 95539,
+            "manpower_reserve": 281048,
+            "equipment_quality": 0.22
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_31": {
+        "name": "Republic of Arstotzka 31",
+        "attributes": {
+            "gdp_trillions": 0.326,
+            "population_millions": 38,
+            "stability_index": 0.78,
+            "corruption_index": 0.42
+        },
+        "resources_balance": {
+            "oil": -0.18,
+            "food": 0.16,
+            "tech": -0.69,
+            "fertilizer": -0.21
+        },
+        "military": {
+            "manpower_active": 10516,
+            "manpower_reserve": 212663,
+            "equipment_quality": 0.55
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_32": {
+        "name": "New Hammerfell 32",
+        "attributes": {
+            "gdp_trillions": 0.383,
+            "population_millions": 8,
+            "stability_index": 0.71,
+            "corruption_index": 0.55
+        },
+        "resources_balance": {
+            "oil": -0.5,
+            "food": -0.23,
+            "tech": -0.36,
+            "fertilizer": 0.14
+        },
+        "military": {
+            "manpower_active": 83544,
+            "manpower_reserve": 57252,
+            "equipment_quality": 0.36
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_33": {
+        "name": "Kingdom of Summerset 33",
+        "attributes": {
+            "gdp_trillions": 0.203,
+            "population_millions": 49,
+            "stability_index": 0.86,
+            "corruption_index": 0.32
+        },
+        "resources_balance": {
+            "oil": 0.19,
+            "food": -0.43,
+            "tech": -0.35,
+            "fertilizer": 0.36
+        },
+        "military": {
+            "manpower_active": 52332,
+            "manpower_reserve": 418982,
+            "equipment_quality": 0.23
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_34": {
+        "name": "Federation of Kalimdor 34",
+        "attributes": {
+            "gdp_trillions": 0.217,
+            "population_millions": 3,
+            "stability_index": 0.63,
+            "corruption_index": 0.17
+        },
+        "resources_balance": {
+            "oil": -0.12,
+            "food": 0.31,
+            "tech": -0.21,
+            "fertilizer": -0.01
+        },
+        "military": {
+            "manpower_active": 94788,
+            "manpower_reserve": 291830,
+            "equipment_quality": 0.3
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_35": {
+        "name": "Republic of Sokovia 35",
+        "attributes": {
+            "gdp_trillions": 0.018,
+            "population_millions": 30,
+            "stability_index": 0.65,
+            "corruption_index": 0.61
+        },
+        "resources_balance": {
+            "oil": 0.43,
+            "food": 0.26,
+            "tech": -0.8,
+            "fertilizer": -0.23
+        },
+        "military": {
+            "manpower_active": 98019,
+            "manpower_reserve": 479990,
+            "equipment_quality": 0.21
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_36": {
+        "name": "Federation of Skyrim 36",
+        "attributes": {
+            "gdp_trillions": 0.321,
+            "population_millions": 8,
+            "stability_index": 0.9,
+            "corruption_index": 0.57
+        },
+        "resources_balance": {
+            "oil": 0.12,
+            "food": -0.05,
+            "tech": -0.37,
+            "fertilizer": 0.24
+        },
+        "military": {
+            "manpower_active": 42155,
+            "manpower_reserve": 222510,
+            "equipment_quality": 0.22
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_37": {
+        "name": "Republic of Qumar 37",
+        "attributes": {
+            "gdp_trillions": 0.056,
+            "population_millions": 15,
+            "stability_index": 0.48,
+            "corruption_index": 0.37
+        },
+        "resources_balance": {
+            "oil": -0.35,
+            "food": 0.49,
+            "tech": -0.5,
+            "fertilizer": 0.0
+        },
+        "military": {
+            "manpower_active": 23188,
+            "manpower_reserve": 463500,
+            "equipment_quality": 0.26
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_38": {
+        "name": "Republic of Argonia 38",
+        "attributes": {
+            "gdp_trillions": 0.036,
+            "population_millions": 27,
+            "stability_index": 0.35,
+            "corruption_index": 0.57
+        },
+        "resources_balance": {
+            "oil": 0.49,
+            "food": 0.42,
+            "tech": -0.42,
+            "fertilizer": -0.23
+        },
+        "military": {
+            "manpower_active": 85060,
+            "manpower_reserve": 295716,
+            "equipment_quality": 0.52
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_39": {
+        "name": "Federation of Cyrodiil 39",
+        "attributes": {
+            "gdp_trillions": 0.245,
+            "population_millions": 6,
+            "stability_index": 0.68,
+            "corruption_index": 0.24
+        },
+        "resources_balance": {
+            "oil": -0.23,
+            "food": 0.44,
+            "tech": -0.78,
+            "fertilizer": 0.34
+        },
+        "military": {
+            "manpower_active": 55638,
+            "manpower_reserve": 212064,
+            "equipment_quality": 0.56
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_40": {
+        "name": "Federation of Skyrim 40",
+        "attributes": {
+            "gdp_trillions": 0.036,
+            "population_millions": 20,
+            "stability_index": 0.38,
+            "corruption_index": 0.35
+        },
+        "resources_balance": {
+            "oil": -0.11,
+            "food": -0.3,
+            "tech": -0.57,
+            "fertilizer": -0.44
+        },
+        "military": {
+            "manpower_active": 73747,
+            "manpower_reserve": 490483,
+            "equipment_quality": 0.44
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_41": {
+        "name": "Republic of Hammerfell 41",
+        "attributes": {
+            "gdp_trillions": 0.22,
+            "population_millions": 3,
+            "stability_index": 0.74,
+            "corruption_index": 0.7
+        },
+        "resources_balance": {
+            "oil": -0.15,
+            "food": -0.17,
+            "tech": -0.46,
+            "fertilizer": 0.19
+        },
+        "military": {
+            "manpower_active": 70551,
+            "manpower_reserve": 293504,
+            "equipment_quality": 0.28
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_42": {
+        "name": "North Valenwood 42",
+        "attributes": {
+            "gdp_trillions": 0.298,
+            "population_millions": 15,
+            "stability_index": 0.76,
+            "corruption_index": 0.71
+        },
+        "resources_balance": {
+            "oil": -0.1,
+            "food": -0.47,
+            "tech": -0.52,
+            "fertilizer": -0.41
+        },
+        "military": {
+            "manpower_active": 74424,
+            "manpower_reserve": 331952,
+            "equipment_quality": 0.44
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_43": {
+        "name": "New Arstotzka 43",
+        "attributes": {
+            "gdp_trillions": 0.257,
+            "population_millions": 14,
+            "stability_index": 0.34,
+            "corruption_index": 0.28
+        },
+        "resources_balance": {
+            "oil": -0.06,
+            "food": -0.0,
+            "tech": -0.15,
+            "fertilizer": 0.29
+        },
+        "military": {
+            "manpower_active": 37153,
+            "manpower_reserve": 306596,
+            "equipment_quality": 0.42
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_44": {
+        "name": "Kingdom of Morrowind 44",
+        "attributes": {
+            "gdp_trillions": 0.459,
+            "population_millions": 50,
+            "stability_index": 0.69,
+            "corruption_index": 0.31
+        },
+        "resources_balance": {
+            "oil": -0.03,
+            "food": -0.19,
+            "tech": -0.12,
+            "fertilizer": -0.1
+        },
+        "military": {
+            "manpower_active": 28232,
+            "manpower_reserve": 351307,
+            "equipment_quality": 0.36
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_45": {
+        "name": "Republic of Morrowind 45",
+        "attributes": {
+            "gdp_trillions": 0.188,
+            "population_millions": 27,
+            "stability_index": 0.4,
+            "corruption_index": 0.28
+        },
+        "resources_balance": {
+            "oil": 0.02,
+            "food": 0.04,
+            "tech": -0.26,
+            "fertilizer": 0.29
+        },
+        "military": {
+            "manpower_active": 72333,
+            "manpower_reserve": 252533,
+            "equipment_quality": 0.29
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_46": {
+        "name": "North Wakanda 46",
+        "attributes": {
+            "gdp_trillions": 0.184,
+            "population_millions": 42,
+            "stability_index": 0.67,
+            "corruption_index": 0.63
+        },
+        "resources_balance": {
+            "oil": -0.49,
+            "food": 0.3,
+            "tech": -0.14,
+            "fertilizer": -0.25
+        },
+        "military": {
+            "manpower_active": 47629,
+            "manpower_reserve": 105947,
+            "equipment_quality": 0.37
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_47": {
+        "name": "South Elsweyr 47",
+        "attributes": {
+            "gdp_trillions": 0.198,
+            "population_millions": 27,
+            "stability_index": 0.61,
+            "corruption_index": 0.74
+        },
+        "resources_balance": {
+            "oil": 0.41,
+            "food": 0.24,
+            "tech": -0.23,
+            "fertilizer": 0.48
+        },
+        "military": {
+            "manpower_active": 27208,
+            "manpower_reserve": 134965,
+            "equipment_quality": 0.31
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_48": {
+        "name": "Republic of Genosha 48",
+        "attributes": {
+            "gdp_trillions": 0.462,
+            "population_millions": 45,
+            "stability_index": 0.51,
+            "corruption_index": 0.76
+        },
+        "resources_balance": {
+            "oil": -0.15,
+            "food": 0.12,
+            "tech": -0.19,
+            "fertilizer": -0.39
+        },
+        "military": {
+            "manpower_active": 96644,
+            "manpower_reserve": 23291,
+            "equipment_quality": 0.28
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_49": {
+        "name": "New Tarkov 49",
+        "attributes": {
+            "gdp_trillions": 0.232,
+            "population_millions": 27,
+            "stability_index": 0.56,
+            "corruption_index": 0.52
+        },
+        "resources_balance": {
+            "oil": -0.4,
+            "food": -0.37,
+            "tech": -0.47,
+            "fertilizer": -0.4
+        },
+        "military": {
+            "manpower_active": 33932,
+            "manpower_reserve": 235218,
+            "equipment_quality": 0.43
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_50": {
+        "name": "North Lordaeron 50",
+        "attributes": {
+            "gdp_trillions": 0.256,
+            "population_millions": 44,
+            "stability_index": 0.79,
+            "corruption_index": 0.14
+        },
+        "resources_balance": {
+            "oil": 0.34,
+            "food": -0.27,
+            "tech": -0.59,
+            "fertilizer": -0.24
+        },
+        "military": {
+            "manpower_active": 33138,
+            "manpower_reserve": 302638,
+            "equipment_quality": 0.51
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_51": {
+        "name": "South Valenwood 51",
+        "attributes": {
+            "gdp_trillions": 0.476,
+            "population_millions": 29,
+            "stability_index": 0.6,
+            "corruption_index": 0.44
+        },
+        "resources_balance": {
+            "oil": -0.23,
+            "food": -0.38,
+            "tech": -0.24,
+            "fertilizer": -0.33
+        },
+        "military": {
+            "manpower_active": 7598,
+            "manpower_reserve": 329299,
+            "equipment_quality": 0.23
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_52": {
+        "name": "Kingdom of Oblivion 52",
+        "attributes": {
+            "gdp_trillions": 0.234,
+            "population_millions": 27,
+            "stability_index": 0.36,
+            "corruption_index": 0.42
+        },
+        "resources_balance": {
+            "oil": 0.15,
+            "food": -0.4,
+            "tech": -0.3,
+            "fertilizer": 0.19
+        },
+        "military": {
+            "manpower_active": 96204,
+            "manpower_reserve": 60310,
+            "equipment_quality": 0.23
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_53": {
+        "name": "Federation of Elsweyr 53",
+        "attributes": {
+            "gdp_trillions": 0.391,
+            "population_millions": 50,
+            "stability_index": 0.32,
+            "corruption_index": 0.49
+        },
+        "resources_balance": {
+            "oil": 0.36,
+            "food": -0.18,
+            "tech": -0.14,
+            "fertilizer": -0.31
+        },
+        "military": {
+            "manpower_active": 23534,
+            "manpower_reserve": 77649,
+            "equipment_quality": 0.55
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_54": {
+        "name": "Republic of Genosha 54",
+        "attributes": {
+            "gdp_trillions": 0.475,
+            "population_millions": 38,
+            "stability_index": 0.37,
+            "corruption_index": 0.2
+        },
+        "resources_balance": {
+            "oil": 0.14,
+            "food": -0.16,
+            "tech": -0.15,
+            "fertilizer": 0.42
+        },
+        "military": {
+            "manpower_active": 58179,
+            "manpower_reserve": 264727,
+            "equipment_quality": 0.2
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_55": {
+        "name": "Federation of Hammerfell 55",
+        "attributes": {
+            "gdp_trillions": 0.219,
+            "population_millions": 18,
+            "stability_index": 0.78,
+            "corruption_index": 0.56
+        },
+        "resources_balance": {
+            "oil": -0.01,
+            "food": 0.44,
+            "tech": -0.51,
+            "fertilizer": -0.06
+        },
+        "military": {
+            "manpower_active": 57188,
+            "manpower_reserve": 75699,
+            "equipment_quality": 0.6
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_56": {
+        "name": "New Gondor 56",
+        "attributes": {
+            "gdp_trillions": 0.32,
+            "population_millions": 9,
+            "stability_index": 0.69,
+            "corruption_index": 0.22
+        },
+        "resources_balance": {
+            "oil": 0.37,
+            "food": -0.03,
+            "tech": -0.62,
+            "fertilizer": 0.03
+        },
+        "military": {
+            "manpower_active": 9077,
+            "manpower_reserve": 234304,
+            "equipment_quality": 0.48
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_57": {
+        "name": "North Lordaeron 57",
+        "attributes": {
+            "gdp_trillions": 0.41,
+            "population_millions": 25,
+            "stability_index": 0.52,
+            "corruption_index": 0.19
+        },
+        "resources_balance": {
+            "oil": -0.06,
+            "food": -0.42,
+            "tech": -0.69,
+            "fertilizer": 0.09
+        },
+        "military": {
+            "manpower_active": 9608,
+            "manpower_reserve": 139440,
+            "equipment_quality": 0.23
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_58": {
+        "name": "Kingdom of Valenwood 58",
+        "attributes": {
+            "gdp_trillions": 0.039,
+            "population_millions": 12,
+            "stability_index": 0.47,
+            "corruption_index": 0.3
+        },
+        "resources_balance": {
+            "oil": 0.16,
+            "food": 0.2,
+            "tech": -0.74,
+            "fertilizer": 0.47
+        },
+        "military": {
+            "manpower_active": 26624,
+            "manpower_reserve": 183729,
+            "equipment_quality": 0.29
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_59": {
+        "name": "Republic of Summerset 59",
+        "attributes": {
+            "gdp_trillions": 0.457,
+            "population_millions": 15,
+            "stability_index": 0.86,
+            "corruption_index": 0.45
+        },
+        "resources_balance": {
+            "oil": -0.32,
+            "food": 0.22,
+            "tech": -0.34,
+            "fertilizer": 0.11
+        },
+        "military": {
+            "manpower_active": 24755,
+            "manpower_reserve": 378931,
+            "equipment_quality": 0.25
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_60": {
+        "name": "Republic of Arstotzka 60",
+        "attributes": {
+            "gdp_trillions": 0.432,
+            "population_millions": 11,
+            "stability_index": 0.46,
+            "corruption_index": 0.11
+        },
+        "resources_balance": {
+            "oil": -0.36,
+            "food": 0.02,
+            "tech": -0.72,
+            "fertilizer": -0.37
+        },
+        "military": {
+            "manpower_active": 13577,
+            "manpower_reserve": 44931,
+            "equipment_quality": 0.53
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_61": {
+        "name": "New Rohan 61",
+        "attributes": {
+            "gdp_trillions": 0.086,
+            "population_millions": 39,
+            "stability_index": 0.34,
+            "corruption_index": 0.57
+        },
+        "resources_balance": {
+            "oil": -0.19,
+            "food": -0.35,
+            "tech": -0.7,
+            "fertilizer": -0.38
+        },
+        "military": {
+            "manpower_active": 90788,
+            "manpower_reserve": 449514,
+            "equipment_quality": 0.26
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_62": {
+        "name": "Kingdom of Summerset 62",
+        "attributes": {
+            "gdp_trillions": 0.053,
+            "population_millions": 8,
+            "stability_index": 0.69,
+            "corruption_index": 0.36
+        },
+        "resources_balance": {
+            "oil": 0.06,
+            "food": 0.46,
+            "tech": -0.48,
+            "fertilizer": -0.22
+        },
+        "military": {
+            "manpower_active": 95092,
+            "manpower_reserve": 200163,
+            "equipment_quality": 0.32
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_63": {
+        "name": "Kingdom of Borginia 63",
+        "attributes": {
+            "gdp_trillions": 0.48,
+            "population_millions": 49,
+            "stability_index": 0.68,
+            "corruption_index": 0.68
+        },
+        "resources_balance": {
+            "oil": -0.16,
+            "food": 0.39,
+            "tech": -0.58,
+            "fertilizer": -0.34
+        },
+        "military": {
+            "manpower_active": 69507,
+            "manpower_reserve": 354364,
+            "equipment_quality": 0.38
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_64": {
+        "name": "New Morrowind 64",
+        "attributes": {
+            "gdp_trillions": 0.357,
+            "population_millions": 17,
+            "stability_index": 0.66,
+            "corruption_index": 0.5
+        },
+        "resources_balance": {
+            "oil": -0.5,
+            "food": 0.02,
+            "tech": -0.7,
+            "fertilizer": 0.39
+        },
+        "military": {
+            "manpower_active": 95503,
+            "manpower_reserve": 497822,
+            "equipment_quality": 0.56
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_65": {
+        "name": "North Lordaeron 65",
+        "attributes": {
+            "gdp_trillions": 0.203,
+            "population_millions": 11,
+            "stability_index": 0.36,
+            "corruption_index": 0.18
+        },
+        "resources_balance": {
+            "oil": -0.31,
+            "food": 0.16,
+            "tech": -0.48,
+            "fertilizer": 0.28
+        },
+        "military": {
+            "manpower_active": 85869,
+            "manpower_reserve": 170564,
+            "equipment_quality": 0.56
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_66": {
+        "name": "Federation of Qumar 66",
+        "attributes": {
+            "gdp_trillions": 0.164,
+            "population_millions": 15,
+            "stability_index": 0.59,
+            "corruption_index": 0.49
+        },
+        "resources_balance": {
+            "oil": 0.47,
+            "food": 0.35,
+            "tech": -0.29,
+            "fertilizer": -0.29
+        },
+        "military": {
+            "manpower_active": 27863,
+            "manpower_reserve": 221566,
+            "equipment_quality": 0.6
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_67": {
+        "name": "South Qumar 67",
+        "attributes": {
+            "gdp_trillions": 0.042,
+            "population_millions": 22,
+            "stability_index": 0.54,
+            "corruption_index": 0.22
+        },
+        "resources_balance": {
+            "oil": -0.21,
+            "food": -0.01,
+            "tech": -0.54,
+            "fertilizer": 0.24
+        },
+        "military": {
+            "manpower_active": 88397,
+            "manpower_reserve": 82487,
+            "equipment_quality": 0.27
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_68": {
+        "name": "Federation of Gondor 68",
+        "attributes": {
+            "gdp_trillions": 0.117,
+            "population_millions": 49,
+            "stability_index": 0.85,
+            "corruption_index": 0.55
+        },
+        "resources_balance": {
+            "oil": 0.38,
+            "food": -0.2,
+            "tech": -0.38,
+            "fertilizer": 0.22
+        },
+        "military": {
+            "manpower_active": 57644,
+            "manpower_reserve": 216405,
+            "equipment_quality": 0.53
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_69": {
+        "name": "Federation of Rohan 69",
+        "attributes": {
+            "gdp_trillions": 0.013,
+            "population_millions": 40,
+            "stability_index": 0.72,
+            "corruption_index": 0.59
+        },
+        "resources_balance": {
+            "oil": -0.02,
+            "food": 0.04,
+            "tech": -0.74,
+            "fertilizer": -0.19
+        },
+        "military": {
+            "manpower_active": 88337,
+            "manpower_reserve": 387686,
+            "equipment_quality": 0.24
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_70": {
+        "name": "Kingdom of Borginia 70",
+        "attributes": {
+            "gdp_trillions": 0.092,
+            "population_millions": 43,
+            "stability_index": 0.36,
+            "corruption_index": 0.53
+        },
+        "resources_balance": {
+            "oil": -0.29,
+            "food": -0.12,
+            "tech": -0.63,
+            "fertilizer": -0.46
+        },
+        "military": {
+            "manpower_active": 74433,
+            "manpower_reserve": 330051,
+            "equipment_quality": 0.23
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_71": {
+        "name": "North High Rock 71",
+        "attributes": {
+            "gdp_trillions": 0.196,
+            "population_millions": 40,
+            "stability_index": 0.56,
+            "corruption_index": 0.34
+        },
+        "resources_balance": {
+            "oil": 0.1,
+            "food": 0.24,
+            "tech": -0.31,
+            "fertilizer": 0.19
+        },
+        "military": {
+            "manpower_active": 55537,
+            "manpower_reserve": 152130,
+            "equipment_quality": 0.21
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_72": {
+        "name": "New Arstotzka 72",
+        "attributes": {
+            "gdp_trillions": 0.395,
+            "population_millions": 25,
+            "stability_index": 0.3,
+            "corruption_index": 0.37
+        },
+        "resources_balance": {
+            "oil": -0.37,
+            "food": 0.11,
+            "tech": -0.7,
+            "fertilizer": 0.26
+        },
+        "military": {
+            "manpower_active": 14708,
+            "manpower_reserve": 75993,
+            "equipment_quality": 0.43
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_73": {
+        "name": "South Genosha 73",
+        "attributes": {
+            "gdp_trillions": 0.213,
+            "population_millions": 50,
+            "stability_index": 0.58,
+            "corruption_index": 0.67
+        },
+        "resources_balance": {
+            "oil": 0.01,
+            "food": 0.28,
+            "tech": -0.54,
+            "fertilizer": -0.1
+        },
+        "military": {
+            "manpower_active": 82607,
+            "manpower_reserve": 42945,
+            "equipment_quality": 0.59
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_74": {
+        "name": "North Mordor 74",
+        "attributes": {
+            "gdp_trillions": 0.056,
+            "population_millions": 3,
+            "stability_index": 0.75,
+            "corruption_index": 0.38
+        },
+        "resources_balance": {
+            "oil": -0.28,
+            "food": 0.42,
+            "tech": -0.13,
+            "fertilizer": 0.0
+        },
+        "military": {
+            "manpower_active": 32351,
+            "manpower_reserve": 393975,
+            "equipment_quality": 0.42
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_75": {
+        "name": "South Mordor 75",
+        "attributes": {
+            "gdp_trillions": 0.364,
+            "population_millions": 29,
+            "stability_index": 0.64,
+            "corruption_index": 0.68
+        },
+        "resources_balance": {
+            "oil": 0.43,
+            "food": -0.33,
+            "tech": -0.32,
+            "fertilizer": -0.27
+        },
+        "military": {
+            "manpower_active": 84024,
+            "manpower_reserve": 200766,
+            "equipment_quality": 0.55
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_76": {
+        "name": "South Elsweyr 76",
+        "attributes": {
+            "gdp_trillions": 0.114,
+            "population_millions": 23,
+            "stability_index": 0.58,
+            "corruption_index": 0.25
+        },
+        "resources_balance": {
+            "oil": 0.21,
+            "food": 0.02,
+            "tech": -0.4,
+            "fertilizer": 0.49
+        },
+        "military": {
+            "manpower_active": 63112,
+            "manpower_reserve": 103874,
+            "equipment_quality": 0.44
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_77": {
+        "name": "New High Rock 77",
+        "attributes": {
+            "gdp_trillions": 0.063,
+            "population_millions": 32,
+            "stability_index": 0.72,
+            "corruption_index": 0.29
+        },
+        "resources_balance": {
+            "oil": -0.04,
+            "food": 0.25,
+            "tech": -0.19,
+            "fertilizer": -0.2
+        },
+        "military": {
+            "manpower_active": 64810,
+            "manpower_reserve": 355537,
+            "equipment_quality": 0.34
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_78": {
+        "name": "South Rohan 78",
+        "attributes": {
+            "gdp_trillions": 0.074,
+            "population_millions": 9,
+            "stability_index": 0.55,
+            "corruption_index": 0.63
+        },
+        "resources_balance": {
+            "oil": -0.03,
+            "food": -0.04,
+            "tech": -0.19,
+            "fertilizer": 0.3
+        },
+        "military": {
+            "manpower_active": 99516,
+            "manpower_reserve": 315781,
+            "equipment_quality": 0.26
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_79": {
+        "name": "North Panem 79",
+        "attributes": {
+            "gdp_trillions": 0.449,
+            "population_millions": 41,
+            "stability_index": 0.54,
+            "corruption_index": 0.16
+        },
+        "resources_balance": {
+            "oil": 0.07,
+            "food": 0.18,
+            "tech": -0.48,
+            "fertilizer": -0.32
+        },
+        "military": {
+            "manpower_active": 66652,
+            "manpower_reserve": 106566,
+            "equipment_quality": 0.38
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_80": {
+        "name": "New Elsweyr 80",
+        "attributes": {
+            "gdp_trillions": 0.334,
+            "population_millions": 18,
+            "stability_index": 0.45,
+            "corruption_index": 0.46
+        },
+        "resources_balance": {
+            "oil": 0.22,
+            "food": 0.18,
+            "tech": -0.1,
+            "fertilizer": 0.3
+        },
+        "military": {
+            "manpower_active": 59340,
+            "manpower_reserve": 444688,
+            "equipment_quality": 0.59
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_81": {
+        "name": "Kingdom of Morrowind 81",
+        "attributes": {
+            "gdp_trillions": 0.47,
+            "population_millions": 1,
+            "stability_index": 0.54,
+            "corruption_index": 0.72
+        },
+        "resources_balance": {
+            "oil": -0.17,
+            "food": -0.25,
+            "tech": -0.48,
+            "fertilizer": -0.13
+        },
+        "military": {
+            "manpower_active": 9143,
+            "manpower_reserve": 398522,
+            "equipment_quality": 0.33
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_82": {
+        "name": "Federation of Azeroth 82",
+        "attributes": {
+            "gdp_trillions": 0.248,
+            "population_millions": 38,
+            "stability_index": 0.44,
+            "corruption_index": 0.19
+        },
+        "resources_balance": {
+            "oil": 0.38,
+            "food": 0.36,
+            "tech": -0.7,
+            "fertilizer": -0.39
+        },
+        "military": {
+            "manpower_active": 86368,
+            "manpower_reserve": 145773,
+            "equipment_quality": 0.43
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_83": {
+        "name": "South Lordaeron 83",
+        "attributes": {
+            "gdp_trillions": 0.322,
+            "population_millions": 25,
+            "stability_index": 0.63,
+            "corruption_index": 0.44
+        },
+        "resources_balance": {
+            "oil": -0.47,
+            "food": 0.05,
+            "tech": -0.44,
+            "fertilizer": -0.07
+        },
+        "military": {
+            "manpower_active": 75375,
+            "manpower_reserve": 430767,
+            "equipment_quality": 0.42
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_84": {
+        "name": "South Kalimdor 84",
+        "attributes": {
+            "gdp_trillions": 0.105,
+            "population_millions": 38,
+            "stability_index": 0.75,
+            "corruption_index": 0.33
+        },
+        "resources_balance": {
+            "oil": -0.24,
+            "food": 0.36,
+            "tech": -0.7,
+            "fertilizer": -0.43
+        },
+        "military": {
+            "manpower_active": 66999,
+            "manpower_reserve": 333837,
+            "equipment_quality": 0.54
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_85": {
+        "name": "North Morrowind 85",
+        "attributes": {
+            "gdp_trillions": 0.443,
+            "population_millions": 49,
+            "stability_index": 0.41,
+            "corruption_index": 0.49
+        },
+        "resources_balance": {
+            "oil": -0.5,
+            "food": 0.33,
+            "tech": -0.2,
+            "fertilizer": 0.06
+        },
+        "military": {
+            "manpower_active": 32976,
+            "manpower_reserve": 347708,
+            "equipment_quality": 0.59
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_86": {
+        "name": "Federation of Elsweyr 86",
+        "attributes": {
+            "gdp_trillions": 0.052,
+            "population_millions": 9,
+            "stability_index": 0.46,
+            "corruption_index": 0.28
+        },
+        "resources_balance": {
+            "oil": 0.46,
+            "food": -0.24,
+            "tech": -0.32,
+            "fertilizer": 0.01
+        },
+        "military": {
+            "manpower_active": 35011,
+            "manpower_reserve": 395383,
+            "equipment_quality": 0.41
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_87": {
+        "name": "South Valenwood 87",
+        "attributes": {
+            "gdp_trillions": 0.404,
+            "population_millions": 39,
+            "stability_index": 0.85,
+            "corruption_index": 0.16
+        },
+        "resources_balance": {
+            "oil": -0.1,
+            "food": -0.46,
+            "tech": -0.46,
+            "fertilizer": 0.31
+        },
+        "military": {
+            "manpower_active": 40423,
+            "manpower_reserve": 404090,
+            "equipment_quality": 0.58
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_88": {
+        "name": "North High Rock 88",
+        "attributes": {
+            "gdp_trillions": 0.338,
+            "population_millions": 2,
+            "stability_index": 0.47,
+            "corruption_index": 0.64
+        },
+        "resources_balance": {
+            "oil": 0.37,
+            "food": 0.08,
+            "tech": -0.24,
+            "fertilizer": -0.46
+        },
+        "military": {
+            "manpower_active": 9323,
+            "manpower_reserve": 117405,
+            "equipment_quality": 0.48
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_89": {
+        "name": "South Qumar 89",
+        "attributes": {
+            "gdp_trillions": 0.104,
+            "population_millions": 11,
+            "stability_index": 0.86,
+            "corruption_index": 0.17
+        },
+        "resources_balance": {
+            "oil": 0.12,
+            "food": 0.28,
+            "tech": -0.1,
+            "fertilizer": 0.18
+        },
+        "military": {
+            "manpower_active": 31462,
+            "manpower_reserve": 102287,
+            "equipment_quality": 0.59
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_90": {
+        "name": "Federation of Hammerfell 90",
+        "attributes": {
+            "gdp_trillions": 0.037,
+            "population_millions": 31,
+            "stability_index": 0.75,
+            "corruption_index": 0.2
+        },
+        "resources_balance": {
+            "oil": 0.13,
+            "food": 0.01,
+            "tech": -0.47,
+            "fertilizer": 0.19
+        },
+        "military": {
+            "manpower_active": 40408,
+            "manpower_reserve": 43949,
+            "equipment_quality": 0.24
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_91": {
+        "name": "North Hammerfell 91",
+        "attributes": {
+            "gdp_trillions": 0.361,
+            "population_millions": 4,
+            "stability_index": 0.88,
+            "corruption_index": 0.33
+        },
+        "resources_balance": {
+            "oil": -0.14,
+            "food": -0.29,
+            "tech": -0.43,
+            "fertilizer": 0.1
+        },
+        "military": {
+            "manpower_active": 64487,
+            "manpower_reserve": 21188,
+            "equipment_quality": 0.48
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_92": {
+        "name": "Republic of Tarkov 92",
+        "attributes": {
+            "gdp_trillions": 0.307,
+            "population_millions": 22,
+            "stability_index": 0.82,
+            "corruption_index": 0.79
+        },
+        "resources_balance": {
+            "oil": -0.29,
+            "food": 0.07,
+            "tech": -0.55,
+            "fertilizer": -0.18
+        },
+        "military": {
+            "manpower_active": 38949,
+            "manpower_reserve": 299157,
+            "equipment_quality": 0.35
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_93": {
+        "name": "South Tarkov 93",
+        "attributes": {
+            "gdp_trillions": 0.327,
+            "population_millions": 17,
+            "stability_index": 0.72,
+            "corruption_index": 0.29
+        },
+        "resources_balance": {
+            "oil": -0.24,
+            "food": -0.31,
+            "tech": -0.72,
+            "fertilizer": 0.31
+        },
+        "military": {
+            "manpower_active": 13706,
+            "manpower_reserve": 76158,
+            "equipment_quality": 0.59
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_94": {
+        "name": "Republic of Valenwood 94",
+        "attributes": {
+            "gdp_trillions": 0.476,
+            "population_millions": 50,
+            "stability_index": 0.56,
+            "corruption_index": 0.28
+        },
+        "resources_balance": {
+            "oil": 0.09,
+            "food": -0.47,
+            "tech": -0.59,
+            "fertilizer": 0.43
+        },
+        "military": {
+            "manpower_active": 33111,
+            "manpower_reserve": 29306,
+            "equipment_quality": 0.25
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_95": {
+        "name": "Kingdom of Hammerfell 95",
+        "attributes": {
+            "gdp_trillions": 0.171,
+            "population_millions": 26,
+            "stability_index": 0.75,
+            "corruption_index": 0.53
+        },
+        "resources_balance": {
+            "oil": -0.47,
+            "food": 0.26,
+            "tech": -0.49,
+            "fertilizer": -0.19
+        },
+        "military": {
+            "manpower_active": 46847,
+            "manpower_reserve": 428809,
+            "equipment_quality": 0.36
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_96": {
+        "name": "Republic of Wakanda 96",
+        "attributes": {
+            "gdp_trillions": 0.285,
+            "population_millions": 24,
+            "stability_index": 0.49,
+            "corruption_index": 0.64
+        },
+        "resources_balance": {
+            "oil": -0.47,
+            "food": 0.1,
+            "tech": -0.7,
+            "fertilizer": 0.47
+        },
+        "military": {
+            "manpower_active": 95511,
+            "manpower_reserve": 280879,
+            "equipment_quality": 0.33
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_97": {
+        "name": "Federation of Elsweyr 97",
+        "attributes": {
+            "gdp_trillions": 0.466,
+            "population_millions": 14,
+            "stability_index": 0.67,
+            "corruption_index": 0.13
+        },
+        "resources_balance": {
+            "oil": -0.04,
+            "food": 0.38,
+            "tech": -0.31,
+            "fertilizer": -0.17
+        },
+        "military": {
+            "manpower_active": 45944,
+            "manpower_reserve": 331475,
+            "equipment_quality": 0.22
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_98": {
+        "name": "Kingdom of Hammerfell 98",
+        "attributes": {
+            "gdp_trillions": 0.19,
+            "population_millions": 6,
+            "stability_index": 0.44,
+            "corruption_index": 0.11
+        },
+        "resources_balance": {
+            "oil": -0.44,
+            "food": -0.03,
+            "tech": -0.56,
+            "fertilizer": 0.46
+        },
+        "military": {
+            "manpower_active": 97520,
+            "manpower_reserve": 405492,
+            "equipment_quality": 0.37
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_99": {
+        "name": "Kingdom of High Rock 99",
+        "attributes": {
+            "gdp_trillions": 0.359,
+            "population_millions": 48,
+            "stability_index": 0.85,
+            "corruption_index": 0.4
+        },
+        "resources_balance": {
+            "oil": -0.01,
+            "food": -0.16,
+            "tech": -0.75,
+            "fertilizer": 0.27
+        },
+        "military": {
+            "manpower_active": 97737,
+            "manpower_reserve": 393429,
+            "equipment_quality": 0.22
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_100": {
+        "name": "Kingdom of Mordor 100",
+        "attributes": {
+            "gdp_trillions": 0.439,
+            "population_millions": 2,
+            "stability_index": 0.67,
+            "corruption_index": 0.21
+        },
+        "resources_balance": {
+            "oil": 0.15,
+            "food": 0.43,
+            "tech": -0.26,
+            "fertilizer": 0.01
+        },
+        "military": {
+            "manpower_active": 55485,
+            "manpower_reserve": 304616,
+            "equipment_quality": 0.56
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_101": {
+        "name": "North Morrowind 101",
+        "attributes": {
+            "gdp_trillions": 0.022,
+            "population_millions": 12,
+            "stability_index": 0.64,
+            "corruption_index": 0.67
+        },
+        "resources_balance": {
+            "oil": 0.31,
+            "food": -0.28,
+            "tech": -0.1,
+            "fertilizer": 0.31
+        },
+        "military": {
+            "manpower_active": 97942,
+            "manpower_reserve": 247233,
+            "equipment_quality": 0.26
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_102": {
+        "name": "South Panem 102",
+        "attributes": {
+            "gdp_trillions": 0.079,
+            "population_millions": 41,
+            "stability_index": 0.42,
+            "corruption_index": 0.2
+        },
+        "resources_balance": {
+            "oil": -0.01,
+            "food": -0.15,
+            "tech": -0.28,
+            "fertilizer": -0.2
+        },
+        "military": {
+            "manpower_active": 95637,
+            "manpower_reserve": 333874,
+            "equipment_quality": 0.47
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_103": {
+        "name": "North Sokovia 103",
+        "attributes": {
+            "gdp_trillions": 0.306,
+            "population_millions": 13,
+            "stability_index": 0.5,
+            "corruption_index": 0.17
+        },
+        "resources_balance": {
+            "oil": -0.24,
+            "food": -0.22,
+            "tech": -0.6,
+            "fertilizer": -0.07
+        },
+        "military": {
+            "manpower_active": 40928,
+            "manpower_reserve": 239327,
+            "equipment_quality": 0.37
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_104": {
+        "name": "South Sokovia 104",
+        "attributes": {
+            "gdp_trillions": 0.128,
+            "population_millions": 49,
+            "stability_index": 0.53,
+            "corruption_index": 0.78
+        },
+        "resources_balance": {
+            "oil": -0.18,
+            "food": -0.5,
+            "tech": -0.46,
+            "fertilizer": -0.36
+        },
+        "military": {
+            "manpower_active": 78113,
+            "manpower_reserve": 353395,
+            "equipment_quality": 0.32
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_105": {
+        "name": "South Panem 105",
+        "attributes": {
+            "gdp_trillions": 0.286,
+            "population_millions": 13,
+            "stability_index": 0.37,
+            "corruption_index": 0.74
+        },
+        "resources_balance": {
+            "oil": -0.48,
+            "food": -0.17,
+            "tech": -0.18,
+            "fertilizer": 0.39
+        },
+        "military": {
+            "manpower_active": 42403,
+            "manpower_reserve": 194991,
+            "equipment_quality": 0.59
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_106": {
+        "name": "Federation of Kalimdor 106",
+        "attributes": {
+            "gdp_trillions": 0.073,
+            "population_millions": 43,
+            "stability_index": 0.67,
+            "corruption_index": 0.11
+        },
+        "resources_balance": {
+            "oil": -0.14,
+            "food": 0.12,
+            "tech": -0.62,
+            "fertilizer": 0.16
+        },
+        "military": {
+            "manpower_active": 55093,
+            "manpower_reserve": 276482,
+            "equipment_quality": 0.38
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_107": {
+        "name": "Republic of Argonia 107",
+        "attributes": {
+            "gdp_trillions": 0.213,
+            "population_millions": 41,
+            "stability_index": 0.55,
+            "corruption_index": 0.25
+        },
+        "resources_balance": {
+            "oil": -0.11,
+            "food": -0.2,
+            "tech": -0.56,
+            "fertilizer": -0.22
+        },
+        "military": {
+            "manpower_active": 84931,
+            "manpower_reserve": 272743,
+            "equipment_quality": 0.22
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_108": {
+        "name": "New Valenwood 108",
+        "attributes": {
+            "gdp_trillions": 0.272,
+            "population_millions": 33,
+            "stability_index": 0.75,
+            "corruption_index": 0.61
+        },
+        "resources_balance": {
+            "oil": -0.36,
+            "food": 0.45,
+            "tech": -0.37,
+            "fertilizer": -0.0
+        },
+        "military": {
+            "manpower_active": 88631,
+            "manpower_reserve": 248154,
+            "equipment_quality": 0.39
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_109": {
+        "name": "North Sokovia 109",
+        "attributes": {
+            "gdp_trillions": 0.405,
+            "population_millions": 1,
+            "stability_index": 0.41,
+            "corruption_index": 0.27
+        },
+        "resources_balance": {
+            "oil": 0.31,
+            "food": 0.18,
+            "tech": -0.32,
+            "fertilizer": -0.02
+        },
+        "military": {
+            "manpower_active": 7777,
+            "manpower_reserve": 263895,
+            "equipment_quality": 0.35
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_110": {
+        "name": "North Rohan 110",
+        "attributes": {
+            "gdp_trillions": 0.281,
+            "population_millions": 5,
+            "stability_index": 0.64,
+            "corruption_index": 0.56
+        },
+        "resources_balance": {
+            "oil": 0.21,
+            "food": -0.17,
+            "tech": -0.6,
+            "fertilizer": -0.15
+        },
+        "military": {
+            "manpower_active": 97189,
+            "manpower_reserve": 489212,
+            "equipment_quality": 0.52
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_111": {
+        "name": "Federation of Valenwood 111",
+        "attributes": {
+            "gdp_trillions": 0.056,
+            "population_millions": 11,
+            "stability_index": 0.56,
+            "corruption_index": 0.69
+        },
+        "resources_balance": {
+            "oil": -0.49,
+            "food": -0.29,
+            "tech": -0.6,
+            "fertilizer": 0.26
+        },
+        "military": {
+            "manpower_active": 90547,
+            "manpower_reserve": 490155,
+            "equipment_quality": 0.57
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_112": {
+        "name": "Republic of Panem 112",
+        "attributes": {
+            "gdp_trillions": 0.237,
+            "population_millions": 5,
+            "stability_index": 0.69,
+            "corruption_index": 0.68
+        },
+        "resources_balance": {
+            "oil": -0.44,
+            "food": -0.13,
+            "tech": -0.53,
+            "fertilizer": -0.33
+        },
+        "military": {
+            "manpower_active": 90293,
+            "manpower_reserve": 219037,
+            "equipment_quality": 0.58
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_113": {
+        "name": "Kingdom of Morrowind 113",
+        "attributes": {
+            "gdp_trillions": 0.081,
+            "population_millions": 30,
+            "stability_index": 0.44,
+            "corruption_index": 0.41
+        },
+        "resources_balance": {
+            "oil": 0.16,
+            "food": -0.43,
+            "tech": -0.27,
+            "fertilizer": 0.3
+        },
+        "military": {
+            "manpower_active": 73679,
+            "manpower_reserve": 431274,
+            "equipment_quality": 0.36
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_114": {
+        "name": "Republic of Kalimdor 114",
+        "attributes": {
+            "gdp_trillions": 0.347,
+            "population_millions": 33,
+            "stability_index": 0.65,
+            "corruption_index": 0.54
+        },
+        "resources_balance": {
+            "oil": -0.47,
+            "food": -0.19,
+            "tech": -0.57,
+            "fertilizer": 0.12
+        },
+        "military": {
+            "manpower_active": 87569,
+            "manpower_reserve": 147898,
+            "equipment_quality": 0.21
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_115": {
+        "name": "Republic of Sokovia 115",
+        "attributes": {
+            "gdp_trillions": 0.373,
+            "population_millions": 24,
+            "stability_index": 0.48,
+            "corruption_index": 0.35
+        },
+        "resources_balance": {
+            "oil": 0.23,
+            "food": -0.49,
+            "tech": -0.62,
+            "fertilizer": -0.19
+        },
+        "military": {
+            "manpower_active": 68429,
+            "manpower_reserve": 447363,
+            "equipment_quality": 0.45
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_116": {
+        "name": "North Elsweyr 116",
+        "attributes": {
+            "gdp_trillions": 0.457,
+            "population_millions": 40,
+            "stability_index": 0.31,
+            "corruption_index": 0.12
+        },
+        "resources_balance": {
+            "oil": 0.11,
+            "food": -0.05,
+            "tech": -0.75,
+            "fertilizer": 0.15
+        },
+        "military": {
+            "manpower_active": 93497,
+            "manpower_reserve": 112377,
+            "equipment_quality": 0.29
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_117": {
+        "name": "Republic of Elsweyr 117",
+        "attributes": {
+            "gdp_trillions": 0.086,
+            "population_millions": 15,
+            "stability_index": 0.68,
+            "corruption_index": 0.4
+        },
+        "resources_balance": {
+            "oil": -0.27,
+            "food": -0.19,
+            "tech": -0.5,
+            "fertilizer": -0.19
+        },
+        "military": {
+            "manpower_active": 55455,
+            "manpower_reserve": 404537,
+            "equipment_quality": 0.45
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_118": {
+        "name": "Kingdom of Borginia 118",
+        "attributes": {
+            "gdp_trillions": 0.319,
+            "population_millions": 3,
+            "stability_index": 0.49,
+            "corruption_index": 0.22
+        },
+        "resources_balance": {
+            "oil": -0.16,
+            "food": -0.02,
+            "tech": -0.11,
+            "fertilizer": -0.36
+        },
+        "military": {
+            "manpower_active": 79405,
+            "manpower_reserve": 482629,
+            "equipment_quality": 0.49
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_119": {
+        "name": "New Argonia 119",
+        "attributes": {
+            "gdp_trillions": 0.393,
+            "population_millions": 36,
+            "stability_index": 0.87,
+            "corruption_index": 0.14
+        },
+        "resources_balance": {
+            "oil": -0.42,
+            "food": -0.11,
+            "tech": -0.65,
+            "fertilizer": -0.39
+        },
+        "military": {
+            "manpower_active": 64117,
+            "manpower_reserve": 68273,
+            "equipment_quality": 0.52
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_120": {
+        "name": "North Oblivion 120",
+        "attributes": {
+            "gdp_trillions": 0.19,
+            "population_millions": 4,
+            "stability_index": 0.36,
+            "corruption_index": 0.36
+        },
+        "resources_balance": {
+            "oil": -0.48,
+            "food": 0.04,
+            "tech": -0.38,
+            "fertilizer": -0.28
+        },
+        "military": {
+            "manpower_active": 28530,
+            "manpower_reserve": 178140,
+            "equipment_quality": 0.6
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_121": {
+        "name": "South Cyrodiil 121",
+        "attributes": {
+            "gdp_trillions": 0.351,
+            "population_millions": 13,
+            "stability_index": 0.42,
+            "corruption_index": 0.13
+        },
+        "resources_balance": {
+            "oil": -0.18,
+            "food": 0.38,
+            "tech": -0.55,
+            "fertilizer": -0.28
+        },
+        "military": {
+            "manpower_active": 64848,
+            "manpower_reserve": 21762,
+            "equipment_quality": 0.36
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_122": {
+        "name": "South Mordor 122",
+        "attributes": {
+            "gdp_trillions": 0.479,
+            "population_millions": 43,
+            "stability_index": 0.67,
+            "corruption_index": 0.21
+        },
+        "resources_balance": {
+            "oil": -0.12,
+            "food": 0.42,
+            "tech": -0.3,
+            "fertilizer": -0.09
+        },
+        "military": {
+            "manpower_active": 11996,
+            "manpower_reserve": 383895,
+            "equipment_quality": 0.53
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_123": {
+        "name": "Kingdom of Kalimdor 123",
+        "attributes": {
+            "gdp_trillions": 0.089,
+            "population_millions": 14,
+            "stability_index": 0.33,
+            "corruption_index": 0.35
+        },
+        "resources_balance": {
+            "oil": -0.14,
+            "food": -0.01,
+            "tech": -0.74,
+            "fertilizer": 0.24
+        },
+        "military": {
+            "manpower_active": 73523,
+            "manpower_reserve": 234727,
+            "equipment_quality": 0.54
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_124": {
+        "name": "Kingdom of Tarkov 124",
+        "attributes": {
+            "gdp_trillions": 0.294,
+            "population_millions": 49,
+            "stability_index": 0.48,
+            "corruption_index": 0.59
+        },
+        "resources_balance": {
+            "oil": -0.22,
+            "food": 0.29,
+            "tech": -0.27,
+            "fertilizer": -0.34
+        },
+        "military": {
+            "manpower_active": 15076,
+            "manpower_reserve": 79086,
+            "equipment_quality": 0.21
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_125": {
+        "name": "New Rohan 125",
+        "attributes": {
+            "gdp_trillions": 0.292,
+            "population_millions": 44,
+            "stability_index": 0.68,
+            "corruption_index": 0.78
+        },
+        "resources_balance": {
+            "oil": 0.24,
+            "food": 0.04,
+            "tech": -0.4,
+            "fertilizer": -0.25
+        },
+        "military": {
+            "manpower_active": 95172,
+            "manpower_reserve": 200494,
+            "equipment_quality": 0.54
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_126": {
+        "name": "New Azeroth 126",
+        "attributes": {
+            "gdp_trillions": 0.438,
+            "population_millions": 13,
+            "stability_index": 0.69,
+            "corruption_index": 0.72
+        },
+        "resources_balance": {
+            "oil": -0.01,
+            "food": 0.5,
+            "tech": -0.19,
+            "fertilizer": 0.09
+        },
+        "military": {
+            "manpower_active": 15276,
+            "manpower_reserve": 135246,
+            "equipment_quality": 0.36
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_127": {
+        "name": "Federation of Summerset 127",
+        "attributes": {
+            "gdp_trillions": 0.315,
+            "population_millions": 50,
+            "stability_index": 0.33,
+            "corruption_index": 0.66
+        },
+        "resources_balance": {
+            "oil": -0.07,
+            "food": 0.2,
+            "tech": -0.65,
+            "fertilizer": -0.03
+        },
+        "military": {
+            "manpower_active": 12092,
+            "manpower_reserve": 166421,
+            "equipment_quality": 0.55
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_128": {
+        "name": "Federation of Morrowind 128",
+        "attributes": {
+            "gdp_trillions": 0.066,
+            "population_millions": 40,
+            "stability_index": 0.77,
+            "corruption_index": 0.29
+        },
+        "resources_balance": {
+            "oil": -0.16,
+            "food": -0.37,
+            "tech": -0.17,
+            "fertilizer": 0.49
+        },
+        "military": {
+            "manpower_active": 81386,
+            "manpower_reserve": 263802,
+            "equipment_quality": 0.26
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_129": {
+        "name": "Federation of Morrowind 129",
+        "attributes": {
+            "gdp_trillions": 0.378,
+            "population_millions": 18,
+            "stability_index": 0.9,
+            "corruption_index": 0.48
+        },
+        "resources_balance": {
+            "oil": 0.34,
+            "food": 0.25,
+            "tech": -0.33,
+            "fertilizer": 0.06
+        },
+        "military": {
+            "manpower_active": 76875,
+            "manpower_reserve": 69011,
+            "equipment_quality": 0.5
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_130": {
+        "name": "South Kalimdor 130",
+        "attributes": {
+            "gdp_trillions": 0.078,
+            "population_millions": 29,
+            "stability_index": 0.31,
+            "corruption_index": 0.53
+        },
+        "resources_balance": {
+            "oil": -0.22,
+            "food": 0.46,
+            "tech": -0.69,
+            "fertilizer": 0.24
+        },
+        "military": {
+            "manpower_active": 63767,
+            "manpower_reserve": 405060,
+            "equipment_quality": 0.48
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_131": {
+        "name": "New Latveria 131",
+        "attributes": {
+            "gdp_trillions": 0.211,
+            "population_millions": 32,
+            "stability_index": 0.76,
+            "corruption_index": 0.2
+        },
+        "resources_balance": {
+            "oil": -0.48,
+            "food": -0.3,
+            "tech": -0.26,
+            "fertilizer": 0.06
+        },
+        "military": {
+            "manpower_active": 19719,
+            "manpower_reserve": 432322,
+            "equipment_quality": 0.58
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_132": {
+        "name": "North Argonia 132",
+        "attributes": {
+            "gdp_trillions": 0.378,
+            "population_millions": 48,
+            "stability_index": 0.53,
+            "corruption_index": 0.51
+        },
+        "resources_balance": {
+            "oil": 0.39,
+            "food": -0.15,
+            "tech": -0.74,
+            "fertilizer": 0.35
+        },
+        "military": {
+            "manpower_active": 98911,
+            "manpower_reserve": 497633,
+            "equipment_quality": 0.21
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_133": {
+        "name": "Kingdom of Latveria 133",
+        "attributes": {
+            "gdp_trillions": 0.472,
+            "population_millions": 7,
+            "stability_index": 0.46,
+            "corruption_index": 0.54
+        },
+        "resources_balance": {
+            "oil": 0.2,
+            "food": -0.12,
+            "tech": -0.4,
+            "fertilizer": 0.16
+        },
+        "military": {
+            "manpower_active": 63888,
+            "manpower_reserve": 318554,
+            "equipment_quality": 0.44
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_134": {
+        "name": "North Tarkov 134",
+        "attributes": {
+            "gdp_trillions": 0.283,
+            "population_millions": 1,
+            "stability_index": 0.42,
+            "corruption_index": 0.62
+        },
+        "resources_balance": {
+            "oil": -0.2,
+            "food": -0.27,
+            "tech": -0.14,
+            "fertilizer": 0.25
+        },
+        "military": {
+            "manpower_active": 11725,
+            "manpower_reserve": 324075,
+            "equipment_quality": 0.48
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_135": {
+        "name": "North Panem 135",
+        "attributes": {
+            "gdp_trillions": 0.185,
+            "population_millions": 15,
+            "stability_index": 0.86,
+            "corruption_index": 0.47
+        },
+        "resources_balance": {
+            "oil": -0.44,
+            "food": -0.24,
+            "tech": -0.7,
+            "fertilizer": 0.19
+        },
+        "military": {
+            "manpower_active": 18481,
+            "manpower_reserve": 197100,
+            "equipment_quality": 0.36
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_136": {
+        "name": "North Wakanda 136",
+        "attributes": {
+            "gdp_trillions": 0.424,
+            "population_millions": 12,
+            "stability_index": 0.36,
+            "corruption_index": 0.35
+        },
+        "resources_balance": {
+            "oil": -0.34,
+            "food": -0.02,
+            "tech": -0.73,
+            "fertilizer": 0.18
+        },
+        "military": {
+            "manpower_active": 23817,
+            "manpower_reserve": 492204,
+            "equipment_quality": 0.26
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_137": {
+        "name": "Kingdom of Cyrodiil 137",
+        "attributes": {
+            "gdp_trillions": 0.349,
+            "population_millions": 45,
+            "stability_index": 0.81,
+            "corruption_index": 0.45
+        },
+        "resources_balance": {
+            "oil": -0.45,
+            "food": -0.1,
+            "tech": -0.68,
+            "fertilizer": 0.21
+        },
+        "military": {
+            "manpower_active": 52083,
+            "manpower_reserve": 388049,
+            "equipment_quality": 0.41
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_138": {
+        "name": "Federation of Rohan 138",
+        "attributes": {
+            "gdp_trillions": 0.316,
+            "population_millions": 19,
+            "stability_index": 0.31,
+            "corruption_index": 0.11
+        },
+        "resources_balance": {
+            "oil": 0.07,
+            "food": 0.16,
+            "tech": -0.66,
+            "fertilizer": 0.16
+        },
+        "military": {
+            "manpower_active": 51925,
+            "manpower_reserve": 89577,
+            "equipment_quality": 0.27
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_139": {
+        "name": "North Panem 139",
+        "attributes": {
+            "gdp_trillions": 0.412,
+            "population_millions": 9,
+            "stability_index": 0.84,
+            "corruption_index": 0.69
+        },
+        "resources_balance": {
+            "oil": -0.49,
+            "food": -0.21,
+            "tech": -0.29,
+            "fertilizer": -0.06
+        },
+        "military": {
+            "manpower_active": 6457,
+            "manpower_reserve": 238436,
+            "equipment_quality": 0.28
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_140": {
+        "name": "New Arstotzka 140",
+        "attributes": {
+            "gdp_trillions": 0.039,
+            "population_millions": 13,
+            "stability_index": 0.35,
+            "corruption_index": 0.28
+        },
+        "resources_balance": {
+            "oil": 0.11,
+            "food": 0.15,
+            "tech": -0.26,
+            "fertilizer": -0.13
+        },
+        "military": {
+            "manpower_active": 57217,
+            "manpower_reserve": 444088,
+            "equipment_quality": 0.43
+        },
+        "diplomacy": {
+            "alignment": "Neutral",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_141": {
+        "name": "South Mordor 141",
+        "attributes": {
+            "gdp_trillions": 0.017,
+            "population_millions": 45,
+            "stability_index": 0.47,
+            "corruption_index": 0.5
+        },
+        "resources_balance": {
+            "oil": -0.11,
+            "food": 0.46,
+            "tech": -0.51,
+            "fertilizer": 0.42
+        },
+        "military": {
+            "manpower_active": 15815,
+            "manpower_reserve": 146734,
+            "equipment_quality": 0.2
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_142": {
+        "name": "New Rohan 142",
+        "attributes": {
+            "gdp_trillions": 0.238,
+            "population_millions": 11,
+            "stability_index": 0.48,
+            "corruption_index": 0.11
+        },
+        "resources_balance": {
+            "oil": 0.31,
+            "food": -0.14,
+            "tech": -0.13,
+            "fertilizer": 0.46
+        },
+        "military": {
+            "manpower_active": 88789,
+            "manpower_reserve": 85040,
+            "equipment_quality": 0.29
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_143": {
+        "name": "Republic of Tarkov 143",
+        "attributes": {
+            "gdp_trillions": 0.105,
+            "population_millions": 43,
+            "stability_index": 0.54,
+            "corruption_index": 0.64
+        },
+        "resources_balance": {
+            "oil": -0.28,
+            "food": -0.36,
+            "tech": -0.36,
+            "fertilizer": -0.33
+        },
+        "military": {
+            "manpower_active": 89888,
+            "manpower_reserve": 313682,
+            "equipment_quality": 0.4
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_144": {
+        "name": "Republic of Tarkov 144",
+        "attributes": {
+            "gdp_trillions": 0.012,
+            "population_millions": 38,
+            "stability_index": 0.34,
+            "corruption_index": 0.64
+        },
+        "resources_balance": {
+            "oil": 0.01,
+            "food": 0.0,
+            "tech": -0.2,
+            "fertilizer": 0.32
+        },
+        "military": {
+            "manpower_active": 57834,
+            "manpower_reserve": 232526,
+            "equipment_quality": 0.49
+        },
+        "diplomacy": {
+            "alignment": "South",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_145": {
+        "name": "Republic of Arstotzka 145",
+        "attributes": {
+            "gdp_trillions": 0.384,
+            "population_millions": 13,
+            "stability_index": 0.8,
+            "corruption_index": 0.22
+        },
+        "resources_balance": {
+            "oil": -0.07,
+            "food": -0.43,
+            "tech": -0.67,
+            "fertilizer": -0.09
+        },
+        "military": {
+            "manpower_active": 99295,
+            "manpower_reserve": 235368,
+            "equipment_quality": 0.59
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_146": {
+        "name": "North Kalimdor 146",
+        "attributes": {
+            "gdp_trillions": 0.173,
+            "population_millions": 37,
+            "stability_index": 0.38,
+            "corruption_index": 0.18
+        },
+        "resources_balance": {
+            "oil": -0.0,
+            "food": -0.15,
+            "tech": -0.58,
+            "fertilizer": 0.3
+        },
+        "military": {
+            "manpower_active": 91471,
+            "manpower_reserve": 175540,
+            "equipment_quality": 0.23
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_147": {
+        "name": "South High Rock 147",
+        "attributes": {
+            "gdp_trillions": 0.125,
+            "population_millions": 3,
+            "stability_index": 0.37,
+            "corruption_index": 0.44
+        },
+        "resources_balance": {
+            "oil": -0.05,
+            "food": 0.23,
+            "tech": -0.51,
+            "fertilizer": -0.33
+        },
+        "military": {
+            "manpower_active": 43782,
+            "manpower_reserve": 170003,
+            "equipment_quality": 0.33
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_148": {
+        "name": "North Genosha 148",
+        "attributes": {
+            "gdp_trillions": 0.094,
+            "population_millions": 5,
+            "stability_index": 0.67,
+            "corruption_index": 0.22
+        },
+        "resources_balance": {
+            "oil": 0.31,
+            "food": -0.25,
+            "tech": -0.72,
+            "fertilizer": 0.27
+        },
+        "military": {
+            "manpower_active": 41121,
+            "manpower_reserve": 129572,
+            "equipment_quality": 0.36
+        },
+        "diplomacy": {
+            "alignment": "West",
+            "rivals": [],
+            "trade_partners": []
+        }
+    },
+    "npc_149": {
+        "name": "Federation of Wakanda 149",
+        "attributes": {
+            "gdp_trillions": 0.096,
+            "population_millions": 11,
+            "stability_index": 0.62,
+            "corruption_index": 0.65
+        },
+        "resources_balance": {
+            "oil": 0.27,
+            "food": -0.39,
+            "tech": -0.21,
+            "fertilizer": -0.24
+        },
+        "military": {
+            "manpower_active": 32358,
+            "manpower_reserve": 414226,
+            "equipment_quality": 0.49
+        },
+        "diplomacy": {
+            "alignment": "East",
+            "rivals": [],
+            "trade_partners": []
+        }
+    }
+}
